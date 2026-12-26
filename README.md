@@ -34,6 +34,9 @@ Start here:
   finetunes after pruning.
 - [tools/README.md](tools/README.md) - public tooling principles for legal AI
   pipelines.
+- [PLI Custom Quant](https://github.com/ProprietaryLegal/pli-custom-quant) for Claude Code and Codex
+  shows how to fit a model to your hardware, choose precision by measured error
+  and check quality and speed on your own workload.
 - [research/v100/README.md](research/v100/README.md) - V100 inference research,
   public-safe benchmark summaries, and testing standards.
 - [research/b70/README.md](research/b70/README.md) - Intel Arc Pro B70
