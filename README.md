@@ -44,7 +44,8 @@ Start here:
   legal-drafting tasks at about half the reasoning ([Hugging Face](https://huggingface.co/ProprietaryLegal/swift-1.5-27b-v100-serving)).
 - [Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4) - DeepSeek-V4.1-Flash-1214 on twelve V100s; clone it and one script
   builds and starts it.
-- [Volta 8X AmPLIfy](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4) - the same model on eight V100s, in EXL3. It replaces
+- [Volta 8X AmPLIfy](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4) - the same model on eight V100s: 7,449 of the 15,360 routed experts in the model's own 4-bit form, the others in EXL3 at 2.4 bits, most of them encoded by us
+  ([model card](https://huggingface.co/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4)). It replaces
   [Volta sPLIt](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017), the build of November 2026.
 - [DGX 2X AmPLIfy](https://github.com/ProprietaryLegal/DGX-2X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2) - the same model on two DGX Sparks.
 - **Retired, replaced by DGX 2X AmPLIfy:** [DGX sPLIce: DeepSeek-V4.1-Flash on 2× DGX Spark + 2x RTX 3090 drafter, x86 offload](research/dgx-spark-offload/README.md) - x86 Engram and RTX 3090
