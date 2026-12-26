@@ -15,46 +15,44 @@ tags:
 - expert-pruning
 - text-generation
 base_model: ProprietaryLegal/Qwen3.5-104b-a10b-LegalReap
+base_model_relation: finetune
 ---
 
 # Qwen3.5-91b-a10b-LegalReap-Layerdrop6
 
-Qwen3.5-91b-a10b-LegalReap-Layerdrop6 is the depth-reduced companion to
-PLI Labs' conservative Qwen3.5 legal REAP checkpoint. It starts from the
-REAP-0.16 model and removes six low-impact decoder layers selected by a
-calibration-driven layer-importance pass.
+<!-- pli:blurb:start -->
 
-This release explores a second compression axis. REAP reduces routed expert
-capacity; Layerdrop6 reduces depth. The result keeps 216 routed experts per
-remaining MoE layer and reduces the network from 48 layers to 42 layers.
+> Published by [PLI Labs](https://proprietarylegal.ai/labs.html), the open research arm of [Proprietary Legal Intelligence](https://proprietarylegal.ai). PLI builds AI systems around a legal organization's own work product, combining retrieval, staged workflows, validation, and attorney review. Visit [proprietarylegal.ai](https://proprietarylegal.ai) to explore our work and discuss what your organization needs.
 
-This is a research/evaluation release, not an unsupervised legal advice system.
-Legal use requires attorney supervision and independent source verification.
+<!-- pli:blurb:end -->
 
-## Release Positioning
+This is a 42-layer version of the [Qwen3.5 REAP 0.16 checkpoint](https://huggingface.co/ProprietaryLegal/Qwen3.5-104b-a10b-LegalReap)
+for researchers studying legal drafting and review.
+Each keeps 216 routed experts and selects eight per token.
 
-The Layerdrop6 model is intentionally presented as a companion artifact, not as
-a replacement for the 48-layer REAP-0.16 checkpoint. It is for evaluators who
-want to compare legal behavior across:
+**No legal benchmark scores are published for this checkpoint.** Fluency
+can hide mistakes in citations, long summaries and tool choices. Test whether
+the model spots missing evidence. Have a lawyer verify every fact and
+citation before relying on a draft. Do not use it for unsupervised advice.
 
-- the original Qwen3.5-122B-A10B base model;
-- the conservative expert-reduced REAP-0.16 checkpoint;
-- a smaller depth-reduced derivative of that checkpoint.
+## Changes by PLI Labs
 
-## Model Details
+Starting from [Qwen3.5-122B-A10B](https://huggingface.co/Qwen/Qwen3.5-122B-A10B),
+we pruned the routed experts from 256 to 216 per layer without merging them.
+We ranked decoder layers on a private legal calibration set and removed
+layers 8, 9, 12, 13, 16 and 17 from the original 48. Removing whole layers
+can introduce errors that expert pruning alone would miss.
 
-| Field | Value |
+## Files and architecture
+
+The BF16 Transformers checkpoint uses `Qwen3_5MoeForCausalLM`.
+Use all 4 safetensors shards with `model.safetensors.index.json`,
+`config.json`, the tokenizer and `chat_template.jinja`. The config records
+Transformers 5.13.0.dev0. The index uses `model.language_model` keys
+and separate expert weights. Check that your loader maps both correctly.
+
+| Property | Value |
 | --- | --- |
-| Model family | Qwen3.5 MoE |
-| Publisher | PLI Labs / Proprietary Legal Intelligence |
-| Release status | Research candidate |
-| Parent checkpoint | ProprietaryLegal/Qwen3.5-104b-a10b-LegalReap |
-| Original base model | Qwen/Qwen3.5-122B-A10B |
-| Base license | Apache-2.0 |
-| Format | Transformers/safetensors checkpoint |
-| Architecture | Qwen3_5MoeForCausalLM |
-| Compression method | REAP expert reduction plus whole-layer drop |
-| Dropped layer indices | 8, 9, 12, 13, 16, 17 |
 | Hidden size | 3072 |
 | Layers | 42 |
 | Parent layers | 48 |
@@ -70,74 +68,27 @@ want to compare legal behavior across:
 | Estimated total parameters | about 91B |
 | Contact | nick@proprietarylegal.com |
 
-## Intended Use
+## License
 
-This candidate is intended for:
+[Apache License 2.0](https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/main/LICENSE)
+applies. The upstream license is included in `LICENSE`. PLI Labs changed the
+weights in all 4 safetensors shards, `model.safetensors.index.json` and
+`config.json` as described above.
 
-- legal-domain compression research;
-- side-by-side evaluation against the 48-layer REAP-0.16 model;
-- lawyer-supervised legal drafting and synthesis experiments;
-- source-grounded summarization and review experiments;
-- local or private evaluation by legal teams.
+[Pruning settings](https://github.com/ProprietaryLegal/pli-labs/blob/main/research/qwen35-legal-reap/STACK_AND_SETTINGS.md) · [PLI Labs model card on GitHub](https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/Qwen3.5-91b-a10b-LegalReap-Layerdrop6/MODEL_CARD.md)
 
-## Out-of-Scope Use
+<!-- pli:footer:start -->
 
-Do not use this candidate for:
+---
 
-- unsupervised legal advice;
-- final court filings without attorney review;
-- citation generation without independent verification;
-- production deployment based only on this model card;
-- claims that layer removal improves legal capability without benchmark support.
+## About PLI Labs
 
-## Method Summary
+“Your proprietary work product is your proprietary intelligence.” PLI Labs is the open research arm of Proprietary Legal Intelligence. We publish legal model prunes, serving recipes for owned hardware, and open-source tools so readers can inspect our methods and test our claims before hiring us.
 
-The parent REAP-0.16 checkpoint was produced by routed-expert pruning from
-Qwen3.5-122B-A10B. This companion model then removes six decoder layers:
+Founded by a practicing trial lawyer, PLI builds AI systems around a legal organization's own work product: retrieval, staged workflows, validation, and attorney review. The approach grew from systems running on live matters in a litigation practice. Our consulting work supports deployment through approved frontier APIs, private cloud, or open-weight models on hardware you own. Explore the research or contact us about your organization's work.
 
-```text
-8, 9, 12, 13, 16, 17
-```
+[Website](https://proprietarylegal.ai) · [PLI Labs](https://proprietarylegal.ai/labs.html) · [Research](https://proprietarylegal.ai/research/index.html) · [GitHub](https://github.com/ProprietaryLegal) · [Hugging Face](https://huggingface.co/ProprietaryLegal) · [Contact](https://proprietarylegal.ai/contact.html)
 
-Those layer indices were selected from a calibration-driven layer-importance
-pass. Public documentation intentionally does not identify private legal source
-items used for calibration or evaluation.
+Proprietary Legal Intelligence LLC is a technology consultancy, not a law firm, and does not provide legal services or legal advice.
 
-## Evaluation Status
-
-Status: research candidate.
-
-The checkpoint is structurally complete and suitable for evaluation. Public
-aggregate legal benchmark tables are not yet attached to this card. Until those
-tables are published, treat the model as a candidate for research and internal
-evaluation rather than a validated production legal model.
-
-## Privacy Boundary
-
-This public release intentionally excludes:
-
-- client names;
-- matter names;
-- legal source item titles;
-- private calibration prompts;
-- attorney-client communications;
-- privileged work product;
-- local hostnames, private paths, credentials, or tokens.
-
-## Limitations
-
-- Layer removal can produce different degradation patterns from expert pruning.
-- Strong fluency is not proof of legal reliability.
-- Public aggregate evaluation tables are still pending.
-- This is not an expert-merged checkpoint; it is a Layerdrop6 derivative of an
-  expert-reduced REAP checkpoint.
-- All legal outputs require attorney review and source verification.
-
-## Links
-
-- Parent model: https://huggingface.co/ProprietaryLegal/Qwen3.5-104b-a10b-LegalReap
-- GitHub documentation: https://github.com/ProprietaryLegal/pli-labs
-- Research packet: https://github.com/ProprietaryLegal/pli-labs/tree/main/research/qwen35-legal-reap
-- Model card mirror: https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/Qwen3.5-91b-a10b-LegalReap-Layerdrop6/MODEL_CARD.md
-- Proprietary Legal: https://proprietarylegal.com
-- PLI research site: https://proprietarylegal.ai
+<!-- pli:footer:end -->

@@ -14,51 +14,45 @@ tags:
 - expert-pruning
 - text-generation
 base_model: Qwen/Qwen3.5-122B-A10B
+base_model_relation: finetune
 ---
 
 # Qwen3.5-104b-a10b-LegalReap
 
-Qwen3.5-104b-a10b-LegalReap is PLI Labs' conservative legal-domain
-expert-reduced Qwen3.5 candidate. It starts from Qwen3.5-122B-A10B and removes
-the stable low-saliency routed-expert core observed under a legal calibration
-workload, reducing each MoE layer from 256 routed experts to 216 while
-preserving the original 48-layer depth, hidden size, tokenizer, and top-8
-routing pattern.
+<!-- pli:blurb:start -->
 
-This is a research/evaluation release, not an unsupervised legal advice system.
-Legal use requires attorney supervision and independent source verification.
+> Published by [PLI Labs](https://proprietarylegal.ai/labs.html), the open research arm of [Proprietary Legal Intelligence](https://proprietarylegal.ai). PLI builds AI systems around a legal organization's own work product, combining retrieval, staged workflows, validation, and attorney review. Visit [proprietarylegal.ai](https://proprietarylegal.ai) to explore our work and discuss what your organization needs.
 
-## Release Positioning
+<!-- pli:blurb:end -->
 
-PLI Labs builds legal AI systems for lawyers who need private, inspectable, and
-locally evaluable model workflows. This release applies that thesis to a large
-open MoE model: instead of pruning around coding benchmarks, the calibration
-direction was legal drafting, factual synthesis, source-grounded review,
-workflow-sensitive reasoning, and conservative refusal behavior.
+This is a text-only prune of [Qwen3.5-122B-A10B](https://huggingface.co/Qwen/Qwen3.5-122B-A10B).
+PLI Labs removed 40 of 256 routed experts from every layer.
+The checkpoint keeps all 48 layers, the original tokenizer and eight active
+experts per token. It is for legal teams testing local drafting and review.
 
-The public claim is deliberately specific:
+**No legal benchmark scores are published for this checkpoint.** Fluency
+can hide mistakes in citations, long summaries and tool choices. Test whether
+the model spots missing evidence. Have a lawyer verify every fact and
+citation before relying on a draft. Do not use it for unsupervised advice.
 
-- this is a legal-domain REAP candidate;
-- it is expert-reduced, not expert-merged;
-- the released files are suitable for research and controlled evaluation;
-- Qwen3.5-122B-A10B appears prune-resistant, so the cut is intentionally
-  conservative;
-- public aggregate legal benchmark tables should be attached before broader
-  validated-production claims are made.
+## Changes by PLI Labs
 
-## Model Details
+Legal calibration covered drafting, factual synthesis, source review, tool
+use and decisions to ask for missing information. Few experts consistently
+ranked low. We chose a conservative REAP setting of 0.16, removed those
+experts without merging them and renormalized the router over the survivors.
+The raw run settings and private calibration material are excluded.
 
-| Field | Value |
+## Files and architecture
+
+The BF16 Transformers checkpoint uses `Qwen3_5MoeForCausalLM`.
+Use all 5 safetensors shards with `model.safetensors.index.json`,
+`config.json`, the tokenizer and `chat_template.jinja`. The config records
+Transformers 5.13.0.dev0. The index uses `model.language_model` keys
+and separate expert weights. Check that your loader maps both correctly.
+
+| Property | Value |
 | --- | --- |
-| Model family | Qwen3.5 MoE |
-| Publisher | PLI Labs / Proprietary Legal Intelligence |
-| Release status | Research candidate |
-| Base model | Qwen/Qwen3.5-122B-A10B |
-| Base license | Apache-2.0 |
-| Format | Transformers/safetensors checkpoint |
-| Architecture | Qwen3_5MoeForCausalLM |
-| Pruning method | REAP-style routed-expert pruning |
-| Router handling | Renormalized over surviving routed experts |
 | Hidden size | 3072 |
 | Layers | 48 |
 | Routed experts | 216 per MoE layer |
@@ -73,88 +67,27 @@ The public claim is deliberately specific:
 | Estimated total parameters | about 104B |
 | Contact | nick@proprietarylegal.com |
 
-## Intended Use
+## License
 
-This candidate is intended for:
+[Apache License 2.0](https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/main/LICENSE)
+applies. The upstream license is included in `LICENSE`. PLI Labs changed the
+weights in all 5 safetensors shards, `model.safetensors.index.json` and
+`config.json` as described above.
 
-- lawyer-supervised legal drafting and revision assistance;
-- long-form legal and factual synthesis;
-- source-grounded summarization and review;
-- retrieval-sensitive analysis;
-- legal workflow/tool-use evaluation;
-- conservative refusal or escalation when the record is incomplete;
-- local or private evaluation by legal teams.
+[Pruning settings](https://github.com/ProprietaryLegal/pli-labs/blob/main/research/qwen35-legal-reap/STACK_AND_SETTINGS.md) · [PLI Labs model card on GitHub](https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/Qwen3.5-104b-a10b-LegalReap/MODEL_CARD.md)
 
-## Out-of-Scope Use
+<!-- pli:footer:start -->
 
-Do not use this candidate for:
+---
 
-- unsupervised legal advice;
-- final court filings without attorney review;
-- citation generation without independent verification;
-- client-specific work where the user cannot verify the source record;
-- production deployment based only on this model card;
-- claims of general coding, chat, or benchmark superiority.
+## About PLI Labs
 
-## Method Summary
+“Your proprietary work product is your proprietary intelligence.” PLI Labs is the open research arm of Proprietary Legal Intelligence. We publish legal model prunes, serving recipes for owned hardware, and open-source tools so readers can inspect our methods and test our claims before hiring us.
 
-The calibration direction was legal work, not generic chat or coding. Public
-documentation intentionally does not identify private legal source items used
-for calibration or evaluation.
+Founded by a practicing trial lawyer, PLI builds AI systems around a legal organization's own work product: retrieval, staged workflows, validation, and attorney review. The approach grew from systems running on live matters in a litigation practice. Our consulting work supports deployment through approved frontier APIs, private cloud, or open-weight models on hardware you own. Explore the research or contact us about your organization's work.
 
-The pruning procedure:
+[Website](https://proprietarylegal.ai) · [PLI Labs](https://proprietarylegal.ai/labs.html) · [Research](https://proprietarylegal.ai/research/index.html) · [GitHub](https://github.com/ProprietaryLegal) · [Hugging Face](https://huggingface.co/ProprietaryLegal) · [Contact](https://proprietarylegal.ai/contact.html)
 
-1. Observe routed-expert usage under a legal calibration workload.
-2. Rank routed experts by REAP-style saliency.
-3. Select the stable low-saliency core rather than forcing a larger prune.
-4. Remove 40 routed experts per MoE layer, reducing 256 experts to 216.
-5. Renormalize routing over survivors.
-6. Save a complete Transformers/safetensors checkpoint.
+Proprietary Legal Intelligence LLC is a technology consultancy, not a law firm, and does not provide legal services or legal advice.
 
-The main technical finding is as important as the artifact: Qwen3.5-122B-A10B
-appears prune-resistant. PLI Labs therefore treats 0.16 as the conservative
-expert-reduction lane and uses quantization, evaluation, and possible future
-expert-merge research as the next levers.
-
-## Evaluation Status
-
-Status: research candidate.
-
-The checkpoint is structurally complete and suitable for evaluation. Public
-aggregate legal benchmark tables are not yet attached to this card. Until those
-tables are published, treat the model as a candidate for research and internal
-evaluation rather than a validated production legal model.
-
-## Privacy Boundary
-
-This public release intentionally excludes:
-
-- client names;
-- matter names;
-- legal source item titles;
-- private calibration prompts;
-- attorney-client communications;
-- privileged work product;
-- local hostnames, private paths, credentials, or tokens.
-
-The raw run configuration included machine-local paths and is not uploaded to
-this repository. A public-safe settings summary is maintained in the PLI Labs
-GitHub documentation.
-
-## Limitations
-
-- Strong fluency is not proof of legal reliability.
-- Expert pruning can preserve surface quality while degrading source fidelity
-  or tool judgment.
-- Public aggregate evaluation tables are still pending.
-- This is not an expert-merged checkpoint; it is an expert-reduced REAP
-  checkpoint.
-- All legal outputs require attorney review and source verification.
-
-## Links
-
-- GitHub documentation: https://github.com/ProprietaryLegal/pli-labs
-- Research packet: https://github.com/ProprietaryLegal/pli-labs/tree/main/research/qwen35-legal-reap
-- Model card mirror: https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/Qwen3.5-104b-a10b-LegalReap/MODEL_CARD.md
-- Proprietary Legal: https://proprietarylegal.com
-- PLI research site: https://proprietarylegal.ai
+<!-- pli:footer:end -->

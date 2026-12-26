@@ -1,7 +1,7 @@
 ---
 license: other
-license_name: minimax-m2.7-license
-license_link: https://github.com/MiniMax-AI/MiniMax-M2.7/blob/main/LICENSE
+license_name: minimax-non-commercial
+license_link: https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf/blob/main/LICENSE
 pipeline_tag: text-generation
 language:
 - en
@@ -14,51 +14,57 @@ tags:
 - mixture-of-experts
 - reap
 - expert-pruning
-base_model: MiniMaxAI/MiniMax-M2.7
+base_model: ProprietaryLegal/minimax-m2.7-legal-reap-0.35
+library_name: llama.cpp
+base_model_relation: quantized
 ---
 
 # MiniMax-M2.7 Legal REAP 0.35 GGUF
 
-This repository contains the GGUF release for PLI Labs' MiniMax-M2.7 Legal REAP
-0.35 candidate.
+<!-- pli:blurb:start -->
 
-The file is intended for local serving experiments with GGUF-compatible
-inference stacks. It is a research/evaluation artifact, not an unsupervised
-legal advice system.
+> Published by [PLI Labs](https://proprietarylegal.ai/labs.html), the open research arm of [Proprietary Legal Intelligence](https://proprietarylegal.ai). PLI builds AI systems around a legal organization's own work product, combining retrieval, staged workflows, validation, and attorney review. Visit [proprietarylegal.ai](https://proprietarylegal.ai) to explore our work and discuss what your organization needs.
 
-Built with MiniMax M2.7.
+<!-- pli:blurb:end -->
 
-## Release Notes
+This Q8_0 GGUF is a single-file quantization of MiniMax-M2.7 Legal REAP 0.35 for local evaluation.
+PLI Labs used legal work to rank and prune the routed experts in
+[MiniMax-M2.7](https://huggingface.co/MiniMaxAI/MiniMax-M2.7).
+The GGUF keeps 167 experts per layer and selects eight per token.
 
-- Format: GGUF.
-- Candidate: MiniMax-M2.7 Legal REAP 0.35.
-- Intended use: lawyer-supervised legal drafting, review, source-grounded
-  analysis, and private local evaluation.
-- Public status: benchmark-backed candidate; sanitized aggregate benchmark
-  tables are pending.
+**No legal benchmark scores are published for this GGUF.** Test drafting,
+review and source accuracy on the quantized file itself. A lawyer must
+check facts and citations. Do not rely on it for unsupervised legal advice.
 
-## Public Positioning
+## File
 
-PLI Labs publishes legal model work for lawyers and legal technologists who
-need private, inspectable AI systems. The 0.35 GGUF is meant to make legal REAP
-evaluation easier on local inference stacks without publishing private
-deployment details.
+`minimax-m2.7-legal-reap-0.35.Q8_0.gguf` contains the model, tokenizer and
+chat template. Use a GGUF runtime with `minimax-m2` support, such as llama.cpp.
+The private calibration material is excluded.
 
-## Privacy Boundary
+[Related BF16 checkpoint](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35)
 
-This release does not include client files, closed-client materials,
-attorney-client communications, privileged work product, private prompts,
-internal host details, local file paths, credentials, or tokens.
+[Pruning notes on GitHub](https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/minimax-m2.7-legal-reap-0.35/MODEL_CARD.md)
 
-## License Boundary
+## License
 
-This model is a derivative of MiniMax-M2.7 and remains subject to the
-MiniMax-M2.7 license. Review the upstream license before use, especially for
-commercial use.
+**Built with MiniMax M2.7.** Keep the copyright and permission notices in the
+[MiniMax Non-Commercial License](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf/blob/main/LICENSE) with copies.
+Commercial use requires prior written authorization from MiniMax and the attribution above.
+The prohibited uses in the appendix apply.
 
-## Links
+<!-- pli:footer:start -->
 
-- PLI Labs: https://proprietarylegal.com
-- Research site: https://proprietarylegal.ai
-- GitHub documentation: https://github.com/ProprietaryLegal/pli-labs
-- Source model card: https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/minimax-m2.7-legal-reap-0.35/MODEL_CARD.md
+---
+
+## About PLI Labs
+
+“Your proprietary work product is your proprietary intelligence.” PLI Labs is the open research arm of Proprietary Legal Intelligence. We publish legal model prunes, serving recipes for owned hardware, and open-source tools so readers can inspect our methods and test our claims before hiring us.
+
+Founded by a practicing trial lawyer, PLI builds AI systems around a legal organization's own work product: retrieval, staged workflows, validation, and attorney review. The approach grew from systems running on live matters in a litigation practice. Our consulting work supports deployment through approved frontier APIs, private cloud, or open-weight models on hardware you own. Explore the research or contact us about your organization's work.
+
+[Website](https://proprietarylegal.ai) · [PLI Labs](https://proprietarylegal.ai/labs.html) · [Research](https://proprietarylegal.ai/research/index.html) · [GitHub](https://github.com/ProprietaryLegal) · [Hugging Face](https://huggingface.co/ProprietaryLegal) · [Contact](https://proprietarylegal.ai/contact.html)
+
+Proprietary Legal Intelligence LLC is a technology consultancy, not a law firm, and does not provide legal services or legal advice.
+
+<!-- pli:footer:end -->

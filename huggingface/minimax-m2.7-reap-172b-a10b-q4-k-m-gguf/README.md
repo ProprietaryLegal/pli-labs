@@ -1,7 +1,7 @@
 ---
 license: other
-license_name: minimax-m2.7-license
-license_link: https://github.com/MiniMax-AI/MiniMax-M2.7/blob/main/LICENSE
+license_name: minimax-non-commercial
+license_link: https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf/blob/main/LICENSE
 pipeline_tag: text-generation
 language:
 - en
@@ -15,69 +15,60 @@ tags:
 - expert-pruning
 - legal-ai
 - b70
-base_model: MiniMaxAI/MiniMax-M2.7
+base_model: saricles/MiniMax-M2.7-REAP-172B-A10B-BF16
+library_name: llama.cpp
+base_model_relation: quantized
 ---
 
 # MiniMax-M2.7 REAP 172B-A10B Q4_K_M GGUF
 
-This repository contains a PLI Labs MiniMax-M2.7 REAP GGUF release intended for
-local large-model serving research. It is the public B70-friendly GGUF artifact
-from the PLI Labs owned-hardware research lane.
+<!-- pli:blurb:start -->
 
-This is a research/evaluation artifact, not an unsupervised legal advice
-system. All legal use requires attorney supervision and independent source
-verification.
+> Published by [PLI Labs](https://proprietarylegal.ai/labs.html), the open research arm of [Proprietary Legal Intelligence](https://proprietarylegal.ai). PLI builds AI systems around a legal organization's own work product, combining retrieval, staged workflows, validation, and attorney review. Visit [proprietarylegal.ai](https://proprietarylegal.ai) to explore our work and discuss what your organization needs.
 
-Built with MiniMax M2.7.
+<!-- pli:blurb:end -->
 
-## Release Notes
+This Q4_K_M GGUF is a quantization of the 172B MiniMax-M2.7 prune.
+It matches the file distributed by
+[exdysa](https://huggingface.co/exdysa/MiniMax-M2.7-REAP-172B-A10B-GGUF).
+The [BF16 prune](https://huggingface.co/saricles/MiniMax-M2.7-REAP-172B-A10B-BF16) by saricles
+removed 25% of the routed experts in [MiniMax-M2.7](https://huggingface.co/MiniMaxAI/MiniMax-M2.7).
+It keeps 192 per layer and routes each token to eight.
 
-- Format: GGUF.
-- Quantization: Q4_K_M.
-- Intended use: local research and lawyer-supervised legal AI evaluation.
-- Hardware framing: tested as part of PLI Labs' B70-class local inference
-  research.
+PLI Labs links this file from its Intel Arc Pro B70 serving research.
+The published B70 launch profile covers a 122B-class model. Its speeds do
+not apply to this file. No legal benchmark scores are published for this GGUF.
 
-The public card intentionally avoids exact launch flags, private topology,
-service ports, internal file paths, and failure runbooks. Those details are
-deployment-specific and are not needed to evaluate the public model artifact.
+## Local evaluation
 
-## Public Positioning
+`MiniMax-M2.7-REAP-172B-A10B-Q4_K_M.gguf` is a single file with a tokenizer
+and chat template. Use a GGUF runtime that supports `minimax-m2`.
+Throughput depends on the hardware and runtime. Validate both before deployment.
 
-PLI Labs studies whether lawyers can run serious legal AI workloads on owned
-hardware instead of sending sensitive work to opaque hosted systems. This GGUF
-supports that research by providing a compact local-serving artifact for
-large-model legal evaluation.
+For legal drafting, review or source analysis, have a lawyer check the record
+and every citation. Do not use it for unsupervised advice or unchecked filings.
 
-## Intended Use
+[B70 research on GitHub](https://github.com/ProprietaryLegal/pli-labs/tree/main/research/b70)
 
-- local serving experiments;
-- legal drafting and review evaluation under lawyer supervision;
-- source-grounded analysis tests;
-- infrastructure comparison across GGUF-compatible runtimes.
+## License
 
-## Out-of-Scope Use
+**Built with MiniMax M2.7.** Keep the copyright and permission notices in the
+[MiniMax Non-Commercial License](https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf/blob/main/LICENSE) with copies.
+Commercial use requires prior written authorization from MiniMax and the attribution above.
+The prohibited uses in the appendix apply.
 
-- unsupervised legal advice;
-- production deployment without legal and technical validation;
-- final court filings without attorney review;
-- claims that one hardware class or runtime is universally superior.
+<!-- pli:footer:start -->
 
-## Privacy Boundary
+---
 
-This release does not include client files, closed-client materials,
-attorney-client communications, privileged work product, private prompts,
-internal host details, local file paths, credentials, or tokens.
+## About PLI Labs
 
-## License Boundary
+“Your proprietary work product is your proprietary intelligence.” PLI Labs is the open research arm of Proprietary Legal Intelligence. We publish legal model prunes, serving recipes for owned hardware, and open-source tools so readers can inspect our methods and test our claims before hiring us.
 
-This model is a derivative of MiniMax-M2.7 and remains subject to the
-MiniMax-M2.7 license. Review the upstream license before use, especially for
-commercial use.
+Founded by a practicing trial lawyer, PLI builds AI systems around a legal organization's own work product: retrieval, staged workflows, validation, and attorney review. The approach grew from systems running on live matters in a litigation practice. Our consulting work supports deployment through approved frontier APIs, private cloud, or open-weight models on hardware you own. Explore the research or contact us about your organization's work.
 
-## Links
+[Website](https://proprietarylegal.ai) · [PLI Labs](https://proprietarylegal.ai/labs.html) · [Research](https://proprietarylegal.ai/research/index.html) · [GitHub](https://github.com/ProprietaryLegal) · [Hugging Face](https://huggingface.co/ProprietaryLegal) · [Contact](https://proprietarylegal.ai/contact.html)
 
-- PLI Labs: https://proprietarylegal.com
-- Research site: https://proprietarylegal.ai
-- B70 research documentation: https://github.com/ProprietaryLegal/pli-labs/tree/main/research/b70
-- GitHub documentation: https://github.com/ProprietaryLegal/pli-labs
+Proprietary Legal Intelligence LLC is a technology consultancy, not a law firm, and does not provide legal services or legal advice.
+
+<!-- pli:footer:end -->

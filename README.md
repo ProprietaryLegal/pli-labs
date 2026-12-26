@@ -1,12 +1,12 @@
 # pli-labs
 
-Public legal AI projects from Proprietary Legal Intelligence.
-
 <!-- pli:blurb:start -->
 
 > Published by [PLI Labs](https://proprietarylegal.ai/labs.html), the open research arm of [Proprietary Legal Intelligence](https://proprietarylegal.ai). PLI builds AI systems around a legal organization's own work product, combining retrieval, staged workflows, validation, and attorney review. Visit [proprietarylegal.ai](https://proprietarylegal.ai) to explore our work and discuss what your organization needs.
 
 <!-- pli:blurb:end -->
+
+Public legal AI projects from Proprietary Legal Intelligence.
 
 PLI Labs publishes legal-specific model work and legal AI tooling for lawyers
 who want systems they can inspect, run locally, and evaluate against real legal
@@ -74,15 +74,11 @@ Start here:
 
 ## Current Status
 
-The MiniMax-M2.7 0.35 and 0.45 legal REAP materials are published as
-benchmark-backed candidate notes with Hugging Face release documentation.
-
-The Qwen3.5-104b-a10b-LegalReap and
-Qwen3.5-91b-a10b-LegalReap-Layerdrop6 artifacts are public research
-candidates derived from Qwen/Qwen3.5-122B-A10B. The expert-reduced checkpoint
-is about 104B parameters; the Layerdrop6 companion is about 91B parameters.
-Public aggregate legal benchmark tables should be added before broader
-validated-release claims.
+The [MiniMax-M2.7 and Qwen3.5 Legal REAP releases](reaps/README.md) are for
+supervised research. No legal benchmark scores are published for the
+MiniMax 0.35 and 0.45 checkpoints, their Q8_0 files, the 104B Qwen prune
+or the 91B Layerdrop6 derivative. File checks establish what was released.
+Legal accuracy remains unverified.
 
 ## Links
 

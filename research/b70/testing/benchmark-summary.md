@@ -44,6 +44,6 @@ Future public B70 benchmark notes should publish:
 - Coarse public rows: [b70-public-results.jsonl](b70-public-results.jsonl)
 - Successful launch profile:
   [successful-launch-profile.md](../findings/successful-launch-profile.md)
-- Hugging Face GGUF: https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf
+- Separate 172B GGUF, outside the measured profile: https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf
 - https://proprietarylegal.com
 - https://proprietarylegal.ai

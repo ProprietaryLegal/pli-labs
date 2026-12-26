@@ -35,7 +35,7 @@ endpoint details, internal file paths, and failure runbooks.
 
 ## Hugging Face Link
 
-- B70-friendly GGUF artifact:
+- Separate 172B GGUF. The published launch measurements concern a 122B-class model.
   https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf
 
 ## Privacy Boundary

@@ -6,11 +6,6 @@ Qwen3.5-91b-a10b-LegalReap-Layerdrop6 is a second Qwen3.5 legal-compression
 candidate from PLI Labs. It starts from the expert-reduced REAP-0.16 checkpoint and removes six
 decoder layers selected by a calibration-driven layer-importance pass.
 
-The candidate is intentionally framed as an evaluation artifact. It is optimistic because it
-opens a practical route toward smaller owned-hardware legal models; it is conservative because
-it does not claim production legal reliability before served, identity-verified legal evals are
-published.
-
 ## Model Details
 
 | Field | Value |
@@ -20,7 +15,7 @@ published.
 | Release status | Research candidate |
 | Base model | Qwen/Qwen3.5-122B-A10B |
 | Parent candidate | Qwen3.5-104b-a10b-LegalReap |
-| Base license | Apache-2.0 |
+| Base license | [Apache License 2.0](https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/main/LICENSE) |
 | Format | Transformers safetensors checkpoint |
 | Compression method | REAP expert reduction plus whole-layer drop |
 | Layers | 42 |
@@ -42,7 +37,6 @@ This candidate is intended for:
 - controlled legal-domain model compression research;
 - owned-hardware serving experiments;
 - lawyer-supervised legal drafting and review evaluation;
-- comparison against the REAP-0.16 expert-reduced checkpoint and the base model;
 - testing whether depth reduction compounds acceptably with conservative expert pruning.
 
 ## Out-of-Scope Use
@@ -66,13 +60,10 @@ The model remains a Qwen3.5 MoE text checkpoint with the same tokenizer and hidd
 primary structural change is depth: 48 layers become 42 layers. The routed expert count remains
 216 per remaining layer from the parent REAP-0.16 candidate.
 
-## Evaluation Status
+## Evaluation status
 
-Status: research candidate.
-
-The checkpoint is structurally complete and suitable for evaluation. Public aggregate legal
-benchmark tables are not yet attached. Until those tables are published, treat the model as a
-candidate for research and internal evaluation rather than a validated production legal model.
+No legal benchmark scores are published for this checkpoint.
+Use it for supervised research. Verify facts, citations and tool choices.
 
 ## Privacy Boundary
 
@@ -84,7 +75,6 @@ credentials, and tokens.
 
 - Depth reduction can affect long-context retention and tool-sensitive reasoning.
 - The model may remain fluent while losing source fidelity.
-- Public aggregate eval tables are pending.
 - This is not an expert-merged checkpoint; it is REAP-0.16 plus layerdrop.
 - All legal use requires attorney review and source verification.
 
@@ -92,10 +82,10 @@ credentials, and tokens.
 
 Public model weights are distributed through Hugging Face, not committed to
 GitHub. Hugging Face file presence and byte sizes were verified on 2026-06-25.
-A separate checksum audit is not yet published.
+The June check did not establish checksum equality.
 
 ## Links
 
-- Hugging Face target: https://huggingface.co/ProprietaryLegal/Qwen3.5-91b-a10b-LegalReap-Layerdrop6
+- Hugging Face: https://huggingface.co/ProprietaryLegal/Qwen3.5-91b-a10b-LegalReap-Layerdrop6
 - GitHub documentation: https://github.com/ProprietaryLegal/pli-labs
 - Proprietary Legal: https://proprietarylegal.com

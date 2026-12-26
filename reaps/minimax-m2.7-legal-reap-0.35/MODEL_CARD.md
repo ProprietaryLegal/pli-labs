@@ -1,18 +1,12 @@
 # Model Card: MiniMax-M2.7 Legal REAP 0.35
 
-## Summary
+PLI Labs pruned MiniMax-M2.7 to 167 routed experts per layer for local
+evaluation of drafting, source review and refusal on incomplete records.
+No legal benchmark scores are published for this checkpoint or its GGUF.
+A lawyer must verify the facts and citations in any draft.
 
-MiniMax-M2.7 Legal REAP 0.35 is a benchmark-backed candidate produced by PLI
-Labs to test legal-domain expert pruning for a large mixture-of-experts model.
-The candidate uses a legal calibration direction rather than a coding benchmark:
-the pruning target is preservation of legal drafting, long-form factual
-synthesis, source-grounded analysis, refusal behavior, and workflow-oriented
-reasoning.
-
-This is a candidate model card. The public repository records the method,
-known structural facts, intended use, limitations, and validation status. Public
-aggregate benchmark tables should be added before this card is treated as a
-validated release card.
+**Built with MiniMax M2.7.** The [MiniMax Non-Commercial License](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35/blob/main/LICENSE)
+requires prior written permission and attribution for commercial use.
 
 ## Model Details
 
@@ -20,7 +14,7 @@ validated release card.
 | --- | --- |
 | Model family | MiniMax-M2.7 |
 | Release name | MiniMax-M2.7 Legal REAP 0.35 |
-| Release status | Benchmark-backed candidate |
+| Release status | Research checkpoint |
 | Publisher | PLI Labs / Proprietary Legal Intelligence |
 | Pruning method | REAP-style routed-expert pruning |
 | Base architecture profile | 62 layers, 256 routed experts per layer, top-8 routing |
@@ -95,24 +89,6 @@ The 0.35 candidate was structurally verified with:
 - no missing indexed shard keys;
 - config showing 167 local experts.
 
-## Evaluation Status
-
-Current status: benchmark-backed candidate.
-
-PLI Labs internal Opus-parity bench testing indicates that the 0.35 prune is
-performing well on the legal comparison tasks used for model selection. Public
-aggregate score tables are still pending and should be added before the
-candidate is promoted to a validated release.
-
-The next public validation update should include:
-
-- aggregate Opus-parity score summaries;
-- task-family coverage;
-- comparison against the 0.45 prune and base model where available;
-- known failures or regressions;
-- recommended deployment envelope;
-- limitations that were discovered during legal evaluation.
-
 ## Hardware and Serving Notes
 
 The run was designed for local owned-hardware evaluation. Deployment should be
@@ -128,47 +104,18 @@ recipes, internal topology, hostnames, ports, or local file paths:
 
 ## Limitations
 
-- Public aggregate benchmark numbers are not yet attached to this card.
-- Public weights are distributed through Hugging Face, not committed to GitHub.
-- Private calibration sources and internal legal eval examples are not public.
-- The card records a candidate, not a production-ready legal advice system.
-- Strong surface fluency is not sufficient validation for legal use.
-- All legal outputs require attorney review and source verification.
-
-## Risk and Safety Considerations
-
-Legal model compression can fail in subtle ways. A pruned model may remain
-fluent while losing source fidelity, refusal behavior, tool-selection judgment,
-or long-context reasoning. This card therefore treats the candidate as
-benchmark-backed but not fully validated.
-
-Any deployment should include:
-
-- source-grounding checks;
-- deterministic document and citation gates where possible;
-- human legal review before client use or filing;
-- logging of prompts, sources, and outputs for auditability;
-- refusal or escalation behavior when source support is incomplete.
-
-## Privacy Boundary
-
-This public card intentionally excludes:
-
-- client names;
-- closed-client materials;
-- attorney-client communications;
-- privileged work product;
-- private hostnames or file paths;
-- raw prompts copied from live matters;
-- secrets, credentials, or tokens.
+The index verifies file structure only. Test source fidelity, refusal, tool
+selection and reasoning across long records. Verify citations, keep an audit
+record and escalate when the evidence is incomplete. The calibration material
+and private evaluations are excluded from the release.
 
 ## Version and Provenance
 
 | Item | Value |
 | --- | --- |
-| Card version | 1.0 |
-| Card date | 2026-06-18 |
-| Public status | Benchmark-backed candidate |
+| Original card version | 1.0 |
+| Original card date | 2026-06-18 |
+| Public status | Research checkpoint |
 | Related README | `README.md` |
 | Campaign narrative | `../../wiki/minimax-m2.7-legal-reap-campaign.md` |
 | Release principles | `../../wiki/release-principles.md` |

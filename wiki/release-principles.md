@@ -40,16 +40,11 @@ the artifact tries to preserve.
 A release can be promotional, but it must not blur status. Use clear labels:
 
 - `validated release` - passed the stated validation checks;
-- `candidate` - prepared for evaluation but not yet shipped;
-- `benchmark-backed candidate` - performing well in current testing, with
-  sanitized score details still pending;
-- `research case study` - useful method history, not necessarily a final
-  release.
+- `candidate` means prepared for evaluation.
+- `research case study` describes the method and its limits.
 
-MiniMax-M2.7 0.35 and 0.45 currently belong in the benchmark-backed candidate
-category because they are performing well in Opus-parity bench testing. Their
-public READMEs should be upgraded with sanitized benchmark summaries before
-they become formal release cards.
+The MiniMax-M2.7 0.35 and 0.45 releases are research case studies.
+Neither has published legal benchmark scores.
 
 ## 5. Preserve Privacy By Design
 

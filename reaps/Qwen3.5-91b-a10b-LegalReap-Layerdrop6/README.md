@@ -2,7 +2,7 @@
 
 Formal candidate model card: [MODEL_CARD.md](MODEL_CARD.md).
 
-Target Hugging Face checkpoint:
+Hugging Face checkpoint:
 [ProprietaryLegal/Qwen3.5-91b-a10b-LegalReap-Layerdrop6](https://huggingface.co/ProprietaryLegal/Qwen3.5-91b-a10b-LegalReap-Layerdrop6).
 
 ## Summary
@@ -24,12 +24,12 @@ network from 48 to 42 layers.
 - Remaining layers: 42.
 - Routed experts per remaining MoE layer: 216.
 - Experts per token: 8 routed experts.
-- Release status: research candidate, not a validated production legal model.
+- Release status: research only. No legal benchmark scores are published.
 
 ## Links
 
-- Hugging Face target: https://huggingface.co/ProprietaryLegal/Qwen3.5-91b-a10b-LegalReap-Layerdrop6
+- Hugging Face: https://huggingface.co/ProprietaryLegal/Qwen3.5-91b-a10b-LegalReap-Layerdrop6
 - PLI Labs GitHub: https://github.com/ProprietaryLegal/pli-labs
 - Model card: [MODEL_CARD.md](MODEL_CARD.md)
 - Upload verification: Hugging Face file presence and byte sizes verified on
-  2026-06-25; a separate checksum audit is not yet published.
+  2026-06-25. The June check did not establish checksum equality.

@@ -45,14 +45,9 @@ checkpoint, reducing the model from 48 layers to 42 while retaining 216 routed
 experts per remaining MoE layer. The resulting companion checkpoint is about
 91B parameters.
 
-That does not prove the smaller model is better. It gives legal evaluators a
-clean comparison point: base model versus expert-reduced model versus
-expert-reduced plus depth-reduced model.
+## What to test
 
-## What To Evaluate Next
-
-Before anyone treats these checkpoints as production legal models, the right
-next tests are practical legal tests:
+Neither checkpoint has published legal benchmark scores. Practical checks include the following.
 
 - source-grounded summarization with answerable and unanswerable prompts;
 - citation discipline, where every material claim must be supported by a source;

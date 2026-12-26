@@ -19,8 +19,8 @@ failed launch recipes.
 
 The promoted lane was a layer-split GGUF server path for a
 122B-class mixture-of-experts model with about 10B active parameters per token.
-The public artifact most closely aligned with this lane is the B70-friendly
-MiniMax-M2.7 legal REAP GGUF release:
+The linked 172B Q4_K_M file is a separate release. The measurements on
+this page do not describe it.
 
 https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf
 

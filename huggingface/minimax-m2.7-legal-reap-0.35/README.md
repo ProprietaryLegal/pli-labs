@@ -1,7 +1,7 @@
 ---
 license: other
-license_name: minimax-m2.7-license
-license_link: https://github.com/MiniMax-AI/MiniMax-M2.7/blob/main/LICENSE
+license_name: minimax-non-commercial
+license_link: https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35/blob/main/LICENSE
 library_name: transformers
 pipeline_tag: text-generation
 language:
@@ -16,42 +16,37 @@ tags:
 - expert-pruning
 - text-generation
 base_model: MiniMaxAI/MiniMax-M2.7
+base_model_relation: finetune
 ---
 
 # MiniMax-M2.7 Legal REAP 0.35
 
-MiniMax-M2.7 Legal REAP 0.35 is a PLI Labs benchmark-backed candidate for
-legal-domain expert pruning. It was produced to test whether a large
-mixture-of-experts model can be compressed around legal drafting, factual
-synthesis, source-grounded analysis, refusal behavior, and workflow-sensitive
-reasoning.
+<!-- pli:blurb:start -->
 
-This is a research/evaluation release, not an unsupervised legal advice system.
-All legal use requires attorney supervision and independent source verification.
+> Published by [PLI Labs](https://proprietarylegal.ai/labs.html), the open research arm of [Proprietary Legal Intelligence](https://proprietarylegal.ai). PLI builds AI systems around a legal organization's own work product, combining retrieval, staged workflows, validation, and attorney review. Visit [proprietarylegal.ai](https://proprietarylegal.ai) to explore our work and discuss what your organization needs.
 
-Built with MiniMax M2.7.
+<!-- pli:blurb:end -->
 
-## Release Positioning
+This BF16 checkpoint is a pruned version of [MiniMax-M2.7](https://huggingface.co/MiniMaxAI/MiniMax-M2.7) for legal teams testing local drafting and review.
+PLI Labs removed 89 of the 256 routed experts in each of the 62 layers, leaving 167 per layer.
+Each token still uses eight experts per layer.
 
-PLI Labs builds legal AI systems for lawyers who need private, inspectable, and
-locally evaluable model workflows. This candidate is part of that work: instead
-of pruning around coding benchmarks, the calibration direction was legal work.
+**No legal benchmark scores are published for this checkpoint.** Its accuracy
+after pruning is unknown. Use it for supervised evaluation only.
 
-The public claim is deliberately narrow:
+## How we chose the experts
 
-- this is a legal-domain REAP candidate;
-- the released files are suitable for research and evaluation;
-- internal evaluation is promising;
-- public aggregate benchmark tables should be attached before broader release
-  claims are made.
-
-## Model Details
+We converted the FP8 weights to BF16 and used router-weighted expert
+activation pruning (REAP). We ranked experts by their activity during legal
+drafting, factual synthesis, workflow decisions and refusals.
+We removed the lowest-ranked experts in each layer. The private calibration
+material is excluded from the release.
 
 | Field | Value |
 | --- | --- |
 | Model family | MiniMax-M2.7 |
 | Publisher | PLI Labs / Proprietary Legal Intelligence |
-| Release status | Benchmark-backed candidate |
+| Release status | Research checkpoint |
 | Format | Transformers/safetensors checkpoint |
 | Pruning method | REAP-style routed-expert pruning |
 | Working precision | bf16 |
@@ -59,51 +54,37 @@ The public claim is deliberately narrow:
 | Base model | MiniMaxAI/MiniMax-M2.7 |
 | Contact | nick@proprietarylegal.com |
 
-## Intended Use
+## What to check
 
-This candidate is intended for:
+The Transformers checkpoint has 61 safetensors shards, `model.safetensors.index.json`,
+`config.json`, the tokenizer and `chat_template.jinja`. Use the full set.
 
-- lawyer-supervised legal drafting and revision assistance;
-- long-form legal and factual synthesis;
-- source-grounded summarization;
-- retrieval-sensitive analysis;
-- conservative refusal or escalation when the record is incomplete;
-- local or private evaluation by legal teams.
+Test long documents, revisions and summaries against their sources. Check
+whether the model distinguishes facts from inferences and flags missing evidence. A lawyer must verify
+every fact and citation before relying on a draft or filing it. Do not use
+the model for unsupervised advice or work you cannot check independently.
 
-## Out-of-Scope Use
+[Pruning notes on GitHub](https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/minimax-m2.7-legal-reap-0.35/MODEL_CARD.md)
 
-Do not use this candidate for:
+## License
 
-- unsupervised legal advice;
-- final court filings without attorney review;
-- citation generation without independent verification;
-- client-specific work where the user cannot verify the source record;
-- production deployment based only on this model card.
+**Built with MiniMax M2.7.** Keep the copyright and permission notices in the
+[MiniMax Non-Commercial License](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35/blob/main/LICENSE) with copies.
+Commercial use requires prior written authorization from MiniMax and the attribution above.
+The prohibited uses in the appendix apply.
 
-## Evaluation Status
+<!-- pli:footer:start -->
 
-Status: benchmark-backed candidate.
+---
 
-PLI Labs internal legal evaluation indicates promising behavior on the target
-comparison tasks. Public aggregate score tables are still pending. Until those
-tables are published, treat this model as a candidate for research and internal
-evaluation rather than a validated production legal model.
+## About PLI Labs
 
-## Privacy Boundary
+“Your proprietary work product is your proprietary intelligence.” PLI Labs is the open research arm of Proprietary Legal Intelligence. We publish legal model prunes, serving recipes for owned hardware, and open-source tools so readers can inspect our methods and test our claims before hiring us.
 
-This release does not include client files, closed-client materials,
-attorney-client communications, privileged work product, private prompts,
-internal host details, local file paths, credentials, or tokens.
+Founded by a practicing trial lawyer, PLI builds AI systems around a legal organization's own work product: retrieval, staged workflows, validation, and attorney review. The approach grew from systems running on live matters in a litigation practice. Our consulting work supports deployment through approved frontier APIs, private cloud, or open-weight models on hardware you own. Explore the research or contact us about your organization's work.
 
-## License Boundary
+[Website](https://proprietarylegal.ai) · [PLI Labs](https://proprietarylegal.ai/labs.html) · [Research](https://proprietarylegal.ai/research/index.html) · [GitHub](https://github.com/ProprietaryLegal) · [Hugging Face](https://huggingface.co/ProprietaryLegal) · [Contact](https://proprietarylegal.ai/contact.html)
 
-This model is a derivative of MiniMax-M2.7 and remains subject to the
-MiniMax-M2.7 license. Review the upstream license before use, especially for
-commercial use.
+Proprietary Legal Intelligence LLC is a technology consultancy, not a law firm, and does not provide legal services or legal advice.
 
-## Links
-
-- PLI Labs: https://proprietarylegal.com
-- Research site: https://proprietarylegal.ai
-- GitHub documentation: https://github.com/ProprietaryLegal/pli-labs
-- GitHub model card: https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/minimax-m2.7-legal-reap-0.35/MODEL_CARD.md
+<!-- pli:footer:end -->

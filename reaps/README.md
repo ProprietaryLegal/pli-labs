@@ -43,18 +43,20 @@ The intended benefits are:
 - [MiniMax-M2.7 REAP 172B-A10B Q4_K_M GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf)
 - [MiniMax-M2.7 campaign narrative](../wiki/minimax-m2.7-legal-reap-campaign.md)
 
-These MiniMax pages are research case studies. They explain the principles and
-the run history. Current Opus-parity bench testing indicates both prunes are
-performing well, so they are framed as benchmark-backed candidates while
-sanitized score summaries are pending. The linked model cards formalize the
-candidate status, intended use, limitations, and privacy boundary without
-inventing public benchmark numbers.
+No legal benchmark scores are published for the MiniMax 0.35 and 0.45
+checkpoints, their Q8_0 files or the Qwen3.5 checkpoints. These releases
+are for supervised evaluation. The 172B GGUF links to a separate prune by
+saricles quantized by exdysa.
 
-The Qwen3.5 pages document a conservative expert-reduced legal REAP and a
-Layerdrop6 companion. The Hugging Face repositories are public release locations
-for model artifacts and model-card documentation. They intentionally avoid
-private infrastructure details such as hostnames, local paths, endpoint ports,
-exact deployment topology, and failure runbooks.
+### Adaptive MiniMax releases
+
+- [MiniMax-M2.7 adaptive BASE](https://huggingface.co/ProprietaryLegal/MiniMax-2.7-LegalReapV2Adaptive-BASE) includes BF16 weights and a padded Q8_0 export. The recovery run produced no public release.
+- [MiniMax-M3 0.22](https://huggingface.co/ProprietaryLegal/minimax-m3-legal-reap-0.22) is a text-only prune under review.
+- [MiniMax-M3 0.25](https://huggingface.co/ProprietaryLegal/minimax-m3-legal-reap-0.25) is a text-only prune under review.
+
+Neither published M3 checkpoint was repaired by further training. The
+held-out divergence and faithfulness checks were never completed. The BF16
+adaptive releases require a loader that honors the counts for each layer.
 
 ## Legal REAP Checklist
 

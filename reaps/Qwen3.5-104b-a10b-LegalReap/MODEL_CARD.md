@@ -18,7 +18,7 @@ requires attorney supervision and independent source verification.
 | Publisher | PLI Labs / Proprietary Legal Intelligence |
 | Release status | Research candidate |
 | Base model | Qwen/Qwen3.5-122B-A10B |
-| Base license | Apache-2.0 |
+| Base license | [Apache License 2.0](https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/main/LICENSE) |
 | Format | Transformers safetensors checkpoint |
 | Pruning method | REAP-style routed-expert pruning |
 | Router handling | Renormalized over surviving routed experts |
@@ -75,14 +75,10 @@ The main technical finding is as important as the artifact: Qwen3.5-122B-A10B ap
 prune-resistant. PLI Labs therefore treats 0.16 as the conservative expert-reduction lane and
 uses quantization, evaluation, and possible future expert-merge research as the next levers.
 
-## Evaluation Status
+## Evaluation status
 
-Status: research candidate.
-
-The checkpoint is structurally complete and suitable for evaluation. Public aggregate legal
-benchmark tables are not yet attached to this card. Until those tables are published, treat the
-model as a candidate for research and internal evaluation rather than a validated production
-legal model.
+No legal benchmark scores are published for this checkpoint.
+Use it for supervised research. Verify facts, citations and tool choices.
 
 ## Privacy Boundary
 
@@ -100,7 +96,6 @@ This public card intentionally excludes:
 
 - Strong fluency is not proof of legal reliability.
 - Expert pruning can preserve surface quality while degrading source fidelity or tool judgment.
-- Public aggregate evaluation tables are still pending.
 - This is not an expert-merged checkpoint; it is an expert-reduced REAP checkpoint.
 - All legal outputs require attorney review and source verification.
 
@@ -108,10 +103,10 @@ This public card intentionally excludes:
 
 Public model weights are distributed through Hugging Face, not committed to
 GitHub. Hugging Face file presence and byte sizes were verified on 2026-06-25.
-A separate checksum audit is not yet published.
+The June check did not establish checksum equality.
 
 ## Links
 
-- Hugging Face target: https://huggingface.co/ProprietaryLegal/Qwen3.5-104b-a10b-LegalReap
+- Hugging Face: https://huggingface.co/ProprietaryLegal/Qwen3.5-104b-a10b-LegalReap
 - GitHub documentation: https://github.com/ProprietaryLegal/pli-labs
 - Proprietary Legal: https://proprietarylegal.com
