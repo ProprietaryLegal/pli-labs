@@ -27,8 +27,9 @@ base_model_relation: finetune
 
 This is a text-only prune of [Qwen3.5-122B-A10B](https://huggingface.co/Qwen/Qwen3.5-122B-A10B).
 PLI Labs removed 40 of 256 routed experts from every layer.
-The checkpoint keeps all 48 layers, the original tokenizer and eight active
-experts per token. It is for legal teams testing local drafting and review.
+The checkpoint keeps all 48 layers and routes each token to eight experts per
+layer. It preserves the base BPE vocabulary and merge order. Use the included
+tokenizer because its added tokens and text splitting rules differ. It is for legal teams testing local drafting and review.
 
 **No legal benchmark scores are published for this checkpoint.** Fluency
 can hide mistakes in citations, long summaries and tool choices. Test whether
@@ -41,7 +42,6 @@ Legal calibration covered drafting, factual synthesis, source review, tool
 use and decisions to ask for missing information. Few experts consistently
 ranked low. We chose a conservative REAP setting of 0.16, removed those
 experts without merging them and renormalized the router over the survivors.
-The raw run settings and private calibration material are excluded.
 
 ## Files and architecture
 
@@ -66,6 +66,22 @@ and separate expert weights. Check that your loader maps both correctly.
 | Indexed tensor bytes | 207,972,470,784 |
 | Estimated total parameters | about 104B |
 | Contact | nick@proprietarylegal.com |
+
+## Privacy Boundary
+
+This public release intentionally excludes:
+
+- client names;
+- matter names;
+- legal source item titles;
+- private calibration prompts;
+- attorney-client communications;
+- privileged work product;
+- local hostnames, private paths, credentials, or tokens.
+
+The raw run configuration included machine-local paths and is not uploaded to
+this repository. A public-safe settings summary is maintained in the PLI Labs
+GitHub documentation.
 
 ## License
 

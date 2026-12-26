@@ -10,7 +10,8 @@ Hugging Face checkpoint:
 Qwen3.5-104b-a10b-LegalReap is PLI Labs' conservative legal-domain expert-pruned
 Qwen3.5 candidate. It starts from Qwen3.5-122B-A10B and removes the stable low-saliency expert
 core observed under legal calibration, reducing each MoE layer from 256 routed experts to 216
-while preserving the original 48-layer depth, hidden size, tokenizer, and top-8 routing pattern.
+while preserving the 48 layers, hidden size, BPE vocabulary, merge order and top-8 routing. Use the
+included tokenizer because its added tokens and text splitting rules differ.
 
 The purpose is practical: make a frontier-scale open MoE more approachable for private legal AI
 experimentation without pretending that smaller automatically means safer. The public release

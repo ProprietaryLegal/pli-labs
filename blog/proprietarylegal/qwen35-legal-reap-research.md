@@ -1,8 +1,6 @@
 # Research Notes: What The Qwen3.5 Legal REAP Run Shows
 
-PLI Labs' Qwen3.5 legal REAP release is built around a simple research question:
-can a very large open mixture-of-experts model be reduced around legal-work
-behavior without treating coding benchmarks as the center of the world?
+PLI Labs used legal work to select which experts to keep in Qwen3.5-122B-A10B.
 
 The public release includes:
 

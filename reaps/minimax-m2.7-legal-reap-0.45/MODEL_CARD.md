@@ -93,8 +93,19 @@ recipes, internal topology, hostnames, ports, or local file paths:
 
 The index verifies file structure only. Test source fidelity, refusal, tool
 selection and reasoning across long records. Verify citations, keep an audit
-record and escalate when the evidence is incomplete. The calibration material
-and private evaluations are excluded from the release.
+record and escalate when the evidence is incomplete.
+
+## Privacy Boundary
+
+This public card intentionally excludes:
+
+- client names;
+- closed-client materials;
+- attorney-client communications;
+- privileged work product;
+- private hostnames or file paths;
+- raw prompts copied from live matters;
+- secrets, credentials, or tokens.
 
 ## Version and Provenance
 

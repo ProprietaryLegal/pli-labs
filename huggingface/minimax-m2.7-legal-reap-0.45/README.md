@@ -39,8 +39,7 @@ after pruning is unknown. Use it for supervised evaluation only.
 We converted the FP8 weights to BF16 and used router-weighted expert
 activation pruning (REAP). We ranked experts by their activity during legal
 drafting, factual synthesis, workflow decisions and refusals.
-We removed the lowest-ranked experts in each layer. The private calibration
-material is excluded from the release.
+We removed the lowest-ranked experts in each layer.
 
 | Field | Value |
 | --- | --- |
@@ -65,6 +64,12 @@ every fact and citation before relying on a draft or filing it. Do not use
 the model for unsupervised advice or work you cannot check independently.
 
 [Pruning notes on GitHub](https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/minimax-m2.7-legal-reap-0.45/MODEL_CARD.md)
+
+## Privacy Boundary
+
+This release does not include client files, closed-client materials,
+attorney-client communications, privileged work product, private prompts,
+internal host details, local file paths, credentials, or tokens.
 
 ## License
 

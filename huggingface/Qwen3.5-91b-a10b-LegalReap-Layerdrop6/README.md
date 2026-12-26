@@ -68,6 +68,18 @@ and separate expert weights. Check that your loader maps both correctly.
 | Estimated total parameters | about 91B |
 | Contact | nick@proprietarylegal.com |
 
+## Privacy Boundary
+
+This public release intentionally excludes:
+
+- client names;
+- matter names;
+- legal source item titles;
+- private calibration prompts;
+- attorney-client communications;
+- privileged work product;
+- local hostnames, private paths, credentials, or tokens.
+
 ## License
 
 [Apache License 2.0](https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/main/LICENSE)

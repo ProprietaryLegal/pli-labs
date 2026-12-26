@@ -50,6 +50,12 @@ and every citation. Do not use it for unsupervised advice or unchecked filings.
 
 [B70 research on GitHub](https://github.com/ProprietaryLegal/pli-labs/tree/main/research/b70)
 
+## Privacy Boundary
+
+This release does not include client files, closed-client materials,
+attorney-client communications, privileged work product, private prompts,
+internal host details, local file paths, credentials, or tokens.
+
 ## License
 
 **Built with MiniMax M2.7.** Keep the copyright and permission notices in the
