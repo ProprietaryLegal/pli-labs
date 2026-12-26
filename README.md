@@ -53,8 +53,8 @@ Start here:
   [Volta sPLIt](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017), the build of November 2026.
 - [Volta 4X AmPLIfy](https://github.com/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4) - the same model on four V100s: every routed expert in the model's own 4-bit form, all of them in host memory, two fifths on the cards as well; the processor computes
   what a round of writing misses. One script builds and starts it.
-- [DGX 2X AmPLIfy](https://github.com/ProprietaryLegal/DGX-2X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2) - the same model on two DGX Sparks.
-- **Retired, replaced by DGX 2X AmPLIfy:** [DGX sPLIce: DeepSeek-V4.1-Flash on 2× DGX Spark + 2x RTX 3090 drafter, x86 offload](research/dgx-spark-offload/README.md) - x86 Engram and RTX 3090
+- [Mega Speed Honeypot](https://github.com/ProprietaryLegal/MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2) - the same model on two DGX Sparks.
+- **Retired, replaced by Mega Speed Honeypot:** [DGX sPLIce: DeepSeek-V4.1-Flash on 2× DGX Spark + 2x RTX 3090 drafter, x86 offload](research/dgx-spark-offload/README.md) - x86 Engram and RTX 3090
   drafter offload, async handoff, long-context tools, and exact acceptance-ceiling analysis.
   [DGX sPLIce source](https://github.com/ProprietaryLegal/DGX-sPLIce-DeepSeek-V4.1-Flash-2xDGX-Spark-2xRTX3090-drafter-x86-offload) ·
   [Hugging Face collection](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-2x-dgx-spark-x86-offload-6adab604a517b426ded3916e). Standalone repositories are canonical; hub folders are snapshots.
