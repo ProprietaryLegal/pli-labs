@@ -1,6 +1,6 @@
 # Restoring GPTQ on Tesla V100 in 1Cat-vLLM — Root Cause and Fix (research note, 2026-07-10)
 
-> **Status: runtime-verified 2026-07-10** on a Tesla V100-SXM2-32GB (host gooch, TP1,
+> **Status: runtime-verified 2026-07-10** on a Tesla V100-SXM2-32GB (TP1,
 > fp16, dedicated sm_70 wheel from `fix/gptq-sm70`, torch 2.10.0+cu128, py3.12). GPTQ
 > (`desc_act=false`) and compressed-tensors WNA16 (zero env flags) both serve with
 > coherent greedy output and sane logprobs — see §7 for the full matrix and the two scope
@@ -104,7 +104,7 @@ On a dedicated sm_70 wheel built from current main (CUDA 12.6, torch 2.10.0+cu12
   official wheel serves Volta and Turing+ together. Proposed to the maintainer; mechanical
   but needs dual-arch runtime testing.
 
-## 7. Runtime verification results (2026-07-10, gooch, Tesla V100-SXM2-32GB, GPU 0)
+## 7. Runtime verification results (2026-07-10, Tesla V100-SXM2-32GB, GPU 0)
 
 Fresh py3.12 venv, `torch==2.10.0+cu128`, wheel built from `fix/gptq-sm70` (`054e2fd2`)
 with `TORCH_CUDA_ARCH_LIST=7.0`; all runs TP1, `dtype=float16`, greedy, `logprobs=3`,
