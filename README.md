@@ -44,6 +44,8 @@ Start here:
 - [research/b70/README.md](research/b70/README.md) - Intel Arc Pro B70
   inference research, sanitized stack findings, and legal-context benchmark
   bands.
+- [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine) - our own serving engine for Tesla V100 cards, in Rust and CUDA, one for all our models. Today it runs
+  DeepSeek V4.1 Flash on twelve cards and Muse Glimmer 1.5 on one, two or four; the others follow. One script builds and starts it.
 - [Swift 1.5 on 4x V100](https://github.com/ProprietaryLegal/swift-1.5-v100) - 1Cat-vLLM 1.5.1 serving recipe for
   Swift 1.5 (a Qwen3.8-27B fine-tune) on four V100-SXM2-32GB, and a blind A/B against Qwen3.8-27B: same quality on six
   legal-drafting tasks at about half the reasoning ([Hugging Face](https://huggingface.co/ProprietaryLegal/swift-1.5-27b-v100-serving)).
@@ -54,7 +56,7 @@ Start here:
 - [NemoChonk Megaspeed Honeypot V-4](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4) - NemoChonk-Nano 95B on four V100s in Mistral's own 4-bit weights: 1CatRT with
   18 kernels of ours. One script builds and starts it.
 - [Inkling Megaspeed Honeypot V-12](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4) — a text server for Inkling 2 Small on twelve 32 GB V100s on three NVLink boards. We include the engine, CUDA kernels, converter, test suite and [measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4#measurements). See the [model files and download status](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4) and [the story behind the build](https://proprietarylegal.github.io/volta-v100-research/posts/inkling-2-small.html).
-- [DeepSeek Megaspeed Honeypot V-12](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4) - DeepSeek-V4.1-Flash-1214 on twelve V100s. At 128K on December 28, one chat read its prompt at 14,577 tokens/s and wrote 340.2 for code and 191.4 for prose. The first token arrived in 9.0 seconds. Eight cards ran at a 185 W limit and four at 200 W.
+- [DeepSeek Megaspeed Honeypot V-12](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4) - DeepSeek-V4.1-Flash-1214 on twelve V100s, on our own engine. At 128K on December 29, one chat read its prompt at 15,239 tokens/s and wrote 360 for code and 213 for prose. The first token arrived in 8.6 seconds. Eight cards ran at a 185 W limit and four at 200 W.
 - [DeepSeek Megaspeed Honeypot V-8](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4) - the same model on eight V100s: 7,449 of the 15,360 routed experts in the model's own 4-bit form, the others in EXL3 at 2.4 bits, most of them encoded by us
   ([model card](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)). It replaces
   [Volta sPLIt](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4/tree/volta-split-1017), the build of November 2026.
