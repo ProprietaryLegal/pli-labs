@@ -84,6 +84,9 @@ Start here:
   - [KV page packing](https://github.com/ProprietaryLegal/dsv41-kv-page-packing-1m) · [HF](https://huggingface.co/ProprietaryLegal/dsv41-kv-page-packing-1m).
   - [Progress report of October 2026](https://github.com/ProprietaryLegal/deepseek-v41-flash-2x-dgx-spark-progress).
   - **2026-10-27:** [full source (all branches)](https://github.com/ProprietaryLegal/dsv41-offload) · [measurement harness](https://github.com/ProprietaryLegal/dsv41-window-harness) · [sampled drafting (PP4)](https://github.com/ProprietaryLegal/dsv41-sampled-drafting) · [status and lessons](research/dgx-spark-offload/2026-10-27-status-and-code.md).
+- **Forks we keep of other people's work:** for the V100 [1Cat-vLLM](https://github.com/ProprietaryLegal/1Cat-vLLM), [v100-skinny](https://github.com/ProprietaryLegal/v100-skinny) and
+  [deepseek-v4.1-v100](https://github.com/ProprietaryLegal/deepseek-v4.1-v100); for the DGX Spark [the two-Spark recipe by MiaAI-Lab](https://github.com/ProprietaryLegal/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks), [sparkmodelbench](https://github.com/ProprietaryLegal/sparkmodelbench),
+  [dgx-spark-deepseek-v41](https://github.com/ProprietaryLegal/dgx-spark-deepseek-v41) and [deepseek-v41-1017-dgx-spark](https://github.com/ProprietaryLegal/deepseek-v41-1017-dgx-spark); and [tessera](https://github.com/ProprietaryLegal/tessera), an inference engine by Kindling AI.
 
 ## Repository Boundaries
 
