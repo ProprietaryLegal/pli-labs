@@ -1,5 +1,7 @@
 # Native DeepSeek-V4.1-Flash-1017 drafter on RTX 3090 (SM86): official MXFP4/FP8 weights, custom kernels, NVLink TP2
 
+> **Retired on November 5, 2026.** For two DGX Sparks use the [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2). This page is kept as a record; its statuses and figures are of October 2026.
+
 **Source code and results, not model weights.** One of the separately usable pieces from PLI Labs' DeepSeek-V4.1-Flash
 deployment on two DGX Spark (GB10) nodes with an x86 offload host. Overview:
 [DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload](https://huggingface.co/ProprietaryLegal/DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload).

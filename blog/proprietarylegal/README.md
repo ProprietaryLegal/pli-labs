@@ -1,6 +1,6 @@
 # ProprietaryLegal.com Blog Drafts
 
-These posts are written for publication at `proprietarylegal.com/blog/`.
+These posts were written for proprietarylegal.com.
 
 ## Qwen3.5 Legal REAP
 
@@ -11,8 +11,9 @@ These posts are written for publication at `proprietarylegal.com/blog/`.
 
 - Markdown: [v100-minimax-m3-deepseek-v4-flash.md](v100-minimax-m3-deepseek-v4-flash.md)
 
-Intended public URLs:
+On the site:
 
-- https://proprietarylegal.com/blog/qwen35-legal-reap-release.html
-- https://proprietarylegal.com/blog/qwen35-legal-reap-research.html
-- https://proprietarylegal.com/blog/v100-minimax-m3-deepseek-v4-flash.html
+- https://proprietarylegal.com/research/qwen35-legal-reap-release.html
+- https://proprietarylegal.com/research/qwen35-legal-reap-research.html
+
+The V100 post is published here only.

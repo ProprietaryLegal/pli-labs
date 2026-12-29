@@ -1,5 +1,7 @@
 # ofl: a small request/response transport over RDMA RC (RoCE v2) and TCP, with responses placed into caller memory
 
+> **Retired on November 5, 2026.** For two DGX Sparks use the [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2). This page is kept as a record; its statuses and figures are of October 2026.
+
 **Source code.** This is the transport under PLI Labs' DeepSeek-V4.1-Flash offloads:
 [remote Engram](https://huggingface.co/ProprietaryLegal/dsv41-remote-engram-rdma) and the
 [remote drafter](https://huggingface.co/ProprietaryLegal/dsv41-remote-dspark-drafter-3090). Overview:

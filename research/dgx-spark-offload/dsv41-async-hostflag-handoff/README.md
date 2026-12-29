@@ -1,5 +1,7 @@
 # Async remote drafting on GB10: the deadlock finding, the CUDA-free hand-off, and the out-of-process proxy
 
+> **Retired on November 5, 2026.** For two DGX Sparks use the [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2). This page is kept as a record; its statuses and figures are of October 2026.
+
 **Source code and findings, not model weights.** One of the separately usable pieces from PLI Labs' DeepSeek-V4.1-Flash
 deployment on two DGX Spark (GB10) nodes with an x86 offload host. Overview:
 [DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload](https://huggingface.co/ProprietaryLegal/DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload).

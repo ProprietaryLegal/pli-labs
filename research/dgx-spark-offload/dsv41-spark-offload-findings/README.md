@@ -1,5 +1,7 @@
 # Findings: offloading DeepSeek-V4.1-Flash from 2× DGX Spark to an x86 host — what costs what, what broke, what didn't help
 
+> **Retired on November 5, 2026.** For two DGX Sparks use the [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2). This page is kept as a record; its statuses and figures are of October 2026.
+
 **Combined findings entry.** Hardware, configuration and the full results table are in
 [DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload](https://huggingface.co/ProprietaryLegal/DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload).
 Each optimization has its own entry, linked at the bottom. Labels used throughout: **measured** = our runs; **upstream** =

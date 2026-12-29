@@ -1,5 +1,7 @@
 # DeepSeek-V4.1-Flash on 2× DGX Spark with x86 RTX 3090 offload
 
+> **Retired on November 5, 2026.** For two DGX Sparks use the [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2). This page is kept as a record; its statuses and figures are of October 2026.
+
 <!-- pli:update:2026-11-01:start -->
 
 **Update 2026-11-01:** the full-stack repository is now **DGX sPLIce**: [ProprietaryLegal/DGX-sPLIce-DeepSeek-V4.1-Flash-2xDGX-Spark-2xRTX3090-drafter-x86-offload](https://github.com/ProprietaryLegal/DGX-sPLIce-DeepSeek-V4.1-Flash-2xDGX-Spark-2xRTX3090-drafter-x86-offload) (DeepSeek-V4.1-Flash on 2x DGX Spark + 2x RTX 3090 drafter, x86 offload). It carries the current production source, the measurements with raw JSON, and the install guide; the old address redirects.
@@ -47,7 +49,7 @@ Work in progress: KV page packing validated on GB10 at 327,680 (production promo
 
 Upstream forks: [Spark image and offload code](https://github.com/ProprietaryLegal/deepseek-v41-1017-dgx-spark) · [two-node launcher](https://github.com/ProprietaryLegal/dgx-spark-deepseek-v41).
 
-[Hugging Face collection](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-2x-dgx-spark-x86-offload-6adab604a517b426ded3916e) · [PLI Labs research](https://proprietarylegal.ai/research/index.html).
+[Hugging Face collection](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-two-dgx-sparks-6adab604a517b426ded3916e) · [PLI Labs research](https://proprietarylegal.ai/research/index.html).
 
 <!-- pli:footer:start -->
 

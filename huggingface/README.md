@@ -32,7 +32,34 @@ website links, and repository links. They should not include:
 - [MiniMax-M2.7 Legal REAP 0.45 GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45-gguf)
 - [MiniMax-M2.7 REAP 172B-A10B Q4_K_M GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf)
 
-- [DeepSeek-V4.1-Flash on 2x DGX Spark + x86 offload (collection)](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-2x-dgx-spark-x86-offload-6adab604a517b426ded3916e)
+- [MiniMax-M2.7 adaptive BASE](https://huggingface.co/ProprietaryLegal/MiniMax-2.7-LegalReapV2Adaptive-BASE)
+- [MiniMax-M3 Legal REAP 0.22](https://huggingface.co/ProprietaryLegal/minimax-m3-legal-reap-0.22)
+- [MiniMax-M3 Legal REAP 0.25](https://huggingface.co/ProprietaryLegal/minimax-m3-legal-reap-0.25)
+- [Qwen3.8-27B-CJK-Trim](https://huggingface.co/ProprietaryLegal/Qwen3.8-27B-CJK-Trim)
+
+Models for the Megaspeed Honeypot builds:
+
+- [DeepSeek V-12, twelve V100s](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
+- [DeepSeek V-8, eight V100s](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)
+- [DeepSeek V-4, four V100s](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4)
+- [Inkling V-12, twelve V100s](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4)
+- [DeepSeek on two DGX Sparks](https://huggingface.co/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
+
+Superseded or merged elsewhere, kept as a record; each page names what to use now:
+
+- [Volta Max uPLIft](https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4)
+- [Volta Full NVFP4](https://huggingface.co/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100)
+- [Volta sPLIt](https://huggingface.co/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-GGUF)
+- [Volta sPLIt HotExperts IQ3_XXS](https://huggingface.co/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-HotExperts-IQ3_XXS) (a reserved name without files)
+- [deepseek-v4.1-flash-sm70](https://huggingface.co/ProprietaryLegal/deepseek-v4.1-flash-sm70)
+- [sm70-fp8-block32-kernels](https://huggingface.co/ProprietaryLegal/sm70-fp8-block32-kernels)
+- [1cat-vllm-sm70-fork](https://huggingface.co/ProprietaryLegal/1cat-vllm-sm70-fork)
+- [DeepSeek-V4-Flash-V100](https://huggingface.co/ProprietaryLegal/DeepSeek-V4-Flash-V100)
+
+DGX sPLIce, the build for two DGX Sparks retired on November 5, 2026, and its parts:
+
+- [DeepSeek-V4.1-Flash on two DGX Sparks (collection)](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-two-dgx-sparks-6adab604a517b426ded3916e)
+- [DeepSeek-V4.1-Flash-1017-EXL3-2.75bpw-LegalWeighted-DGX-Spark](https://huggingface.co/ProprietaryLegal/DeepSeek-V4.1-Flash-1017-EXL3-2.75bpw-LegalWeighted-DGX-Spark)
 - [DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload](https://huggingface.co/ProprietaryLegal/DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload)
 - [dsv41-spark-offload-findings](https://huggingface.co/ProprietaryLegal/dsv41-spark-offload-findings)
 - [dsv41-exact-acceptance-ceiling](https://huggingface.co/ProprietaryLegal/dsv41-exact-acceptance-ceiling)
@@ -43,8 +70,15 @@ website links, and repository links. They should not include:
 - [dsv41-async-hostflag-handoff](https://huggingface.co/ProprietaryLegal/dsv41-async-hostflag-handoff)
 - [ofl-rdma-transport](https://huggingface.co/ProprietaryLegal/ofl-rdma-transport)
 - [dsv41-longctx-bench-tools](https://huggingface.co/ProprietaryLegal/dsv41-longctx-bench-tools)
+- [dsv41-kv-page-packing-1m](https://huggingface.co/ProprietaryLegal/dsv41-kv-page-packing-1m)
+- [dsv41-offload](https://huggingface.co/ProprietaryLegal/dsv41-offload)
+- [dsv41-window-harness](https://huggingface.co/ProprietaryLegal/dsv41-window-harness)
+- [dsv41-sampled-drafting](https://huggingface.co/ProprietaryLegal/dsv41-sampled-drafting)
+
+Recipes and data:
 
 - [swift-1.5-27b-v100-serving](https://huggingface.co/ProprietaryLegal/swift-1.5-27b-v100-serving) (Swift 1.5 / Qwen3.8-27B on 4x V100: serving recipe and A/B)
+- [pli-local-llm-serving-results](https://huggingface.co/datasets/ProprietaryLegal/pli-local-llm-serving-results) (dataset: speeds on four RTX 3090s; [recipes and patches](https://github.com/Mermiges/pli-local-llm-serving))
 
 ## Model Card Sources
 

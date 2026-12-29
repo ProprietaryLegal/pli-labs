@@ -1,5 +1,7 @@
 # Two-card (TP2 over NVLink) DSpark drafter worker for DeepSeek-V4.1-Flash
 
+> **Retired on November 5, 2026.** For two DGX Sparks use the [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2). This page is kept as a record; its statuses and figures are of October 2026.
+
 **Source code, not model weights.** One of the separately usable optimizations from PLI Labs' DeepSeek-V4.1-Flash deployment
 on two DGX Spark (GB10) nodes with an x86 offload host. It extends the
 [remote 3090 drafter](https://huggingface.co/ProprietaryLegal/dsv41-remote-dspark-drafter-3090) from one card to an NVLinked

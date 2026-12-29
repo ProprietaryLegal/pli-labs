@@ -39,12 +39,16 @@ Start here:
 - [PLI Custom Quant](https://github.com/ProprietaryLegal/pli-custom-quant) for Claude Code and Codex
   shows how to fit a model to your hardware, choose precision by measured error
   and check quality and speed on your own workload.
-- [research/v100/README.md](research/v100/README.md) - V100 inference research,
+- [Volta V100 research](https://proprietarylegal.github.io/volta-v100-research/) ([source](https://github.com/ProprietaryLegal/volta-v100-research)) - every V100 build with its numbers in one
+  table, what worked and what did not, how to write a kernel for the card, and the parts list.
+- [PLI Volta Builder](https://github.com/ProprietaryLegal/pli-volta-builder) - the method behind the V100 builds, as a skill for coding agents.
+- [v100-memory-clock](https://github.com/ProprietaryLegal/v100-memory-clock) - raising the memory clock of a V100 at every boot, with tests and results.
+- [research/v100/README.md](research/v100/README.md) - V100 inference research of June and July 2026,
   public-safe benchmark summaries, and testing standards.
 - [research/b70/README.md](research/b70/README.md) - Intel Arc Pro B70
   inference research, sanitized stack findings, and legal-context benchmark
   bands.
-- [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine) - our own serving engine for Tesla V100 cards, in Rust and CUDA, one for all our models. Today it runs
+- [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine) - our own serving engine for Tesla V100 cards, in Rust and CUDA, one for all our models. It runs
   DeepSeek V4.1 Flash on twelve cards and Muse Glimmer 1.5 on one, two or four; the others follow. One script builds and starts it.
 - [Swift 1.5 on 4x V100](https://github.com/ProprietaryLegal/swift-1.5-v100) - 1Cat-vLLM 1.5.1 serving recipe for
   Swift 1.5 (a Qwen3.8-27B fine-tune) on four V100-SXM2-32GB, and a blind A/B against Qwen3.8-27B: same quality on six
@@ -55,18 +59,18 @@ Start here:
   (measured on 32 GB cards held to 16 GB, not run on real 16 GB cards). One script builds and starts it.
 - [NemoChonk Megaspeed Honeypot V-4](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4) - NemoChonk-Nano 95B on four V100s in Mistral's own 4-bit weights: 1CatRT with
   18 kernels of ours. One script builds and starts it.
-- [Inkling Megaspeed Honeypot V-12](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4) — a text server for Inkling 2 Small on twelve 32 GB V100s on three NVLink boards. We include the engine, CUDA kernels, converter, test suite and [measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4#measurements). See the [model files and download status](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4) and [the story behind the build](https://proprietarylegal.github.io/volta-v100-research/posts/inkling-2-small.html).
+- [Inkling Megaspeed Honeypot V-12](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4) — a text server for Inkling 2 Small on twelve 32 GB V100s on three NVLink boards. We include the engine, CUDA kernels, converter, test suite and [measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4#measurements). One script builds and starts it. See the [model files](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4) and [the story behind the build](https://proprietarylegal.github.io/volta-v100-research/posts/inkling-2-small.html).
 - [DeepSeek Megaspeed Honeypot V-12](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4) - DeepSeek-V4.1-Flash-1214 on twelve V100s, on our own engine. At 128K on December 29, one chat read its prompt at 15,239 tokens/s and wrote 360 for code and 213 for prose. The first token arrived in 8.6 seconds. Eight cards ran at a 185 W limit and four at 200 W.
 - [DeepSeek Megaspeed Honeypot V-8](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4) - the same model on eight V100s: 7,449 of the 15,360 routed experts in the model's own 4-bit form, the others in EXL3 at 2.4 bits, most of them encoded by us
   ([model card](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)). It replaces
-  [Volta sPLIt](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4/tree/volta-split-1017), the build of November 2026.
+  [Volta sPLIt](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4/tree/volta-split-1017), the build of November 2026. Two other builds of that month are superseded too and kept as a record: [Volta Max uPLIft](https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4) and [Volta Full NVFP4](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100).
 - [DeepSeek Megaspeed Honeypot V-4](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4) - the same model on four V100s: every routed expert in the model's own 4-bit form, all of them in host memory, two fifths on the cards as well; the processor computes
   what a round of writing misses. One script builds and starts it.
 - [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2) - the same model on two DGX Sparks.
 - **Retired, replaced by the DGX Megaspeed Honeypot:** [DGX sPLIce: DeepSeek-V4.1-Flash on 2× DGX Spark + 2x RTX 3090 drafter, x86 offload](research/dgx-spark-offload/README.md) - x86 Engram and RTX 3090
   drafter offload, async handoff, long-context tools, and exact acceptance-ceiling analysis.
   [DGX sPLIce source](https://github.com/ProprietaryLegal/DGX-sPLIce-DeepSeek-V4.1-Flash-2xDGX-Spark-2xRTX3090-drafter-x86-offload) ·
-  [Hugging Face collection](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-2x-dgx-spark-x86-offload-6adab604a517b426ded3916e). Standalone repositories are canonical; hub folders are snapshots.
+  [Hugging Face collection](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-two-dgx-sparks-6adab604a517b426ded3916e). Standalone repositories are canonical; hub folders are snapshots.
   - [Async host-flag handoff](https://github.com/ProprietaryLegal/dsv41-async-hostflag-handoff) · [HF](https://huggingface.co/ProprietaryLegal/dsv41-async-hostflag-handoff).
   - [Remote RTX 3090 drafter](https://github.com/ProprietaryLegal/dsv41-remote-dspark-drafter-3090) · [HF](https://huggingface.co/ProprietaryLegal/dsv41-remote-dspark-drafter-3090).
   - [NVLink two-card drafter](https://github.com/ProprietaryLegal/dsv41-dspark-drafter-tp2-nvlink) · [HF](https://huggingface.co/ProprietaryLegal/dsv41-dspark-drafter-tp2-nvlink).
@@ -77,6 +81,8 @@ Start here:
   - [Exact acceptance ceiling](https://github.com/ProprietaryLegal/dsv41-exact-acceptance-ceiling) · [HF](https://huggingface.co/ProprietaryLegal/dsv41-exact-acceptance-ceiling).
   - [DGX sPLIce (full stack)](https://github.com/ProprietaryLegal/DGX-sPLIce-DeepSeek-V4.1-Flash-2xDGX-Spark-2xRTX3090-drafter-x86-offload) · [HF](https://huggingface.co/ProprietaryLegal/DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload).
   - [Offload findings](https://github.com/ProprietaryLegal/dsv41-spark-offload-findings) · [HF](https://huggingface.co/ProprietaryLegal/dsv41-spark-offload-findings).
+  - [KV page packing](https://github.com/ProprietaryLegal/dsv41-kv-page-packing-1m) · [HF](https://huggingface.co/ProprietaryLegal/dsv41-kv-page-packing-1m).
+  - [Progress report of October 2026](https://github.com/ProprietaryLegal/deepseek-v41-flash-2x-dgx-spark-progress).
   - **2026-10-27:** [full source (all branches)](https://github.com/ProprietaryLegal/dsv41-offload) · [measurement harness](https://github.com/ProprietaryLegal/dsv41-window-harness) · [sampled drafting (PP4)](https://github.com/ProprietaryLegal/dsv41-sampled-drafting) · [status and lessons](research/dgx-spark-offload/2026-10-27-status-and-code.md).
 
 ## Repository Boundaries

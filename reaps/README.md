@@ -51,8 +51,8 @@ saricles quantized by exdysa.
 ### Adaptive MiniMax releases
 
 - [MiniMax-M2.7 adaptive BASE](https://huggingface.co/ProprietaryLegal/MiniMax-2.7-LegalReapV2Adaptive-BASE) includes BF16 weights and a padded Q8_0 export. The recovery run produced no public release.
-- [MiniMax-M3 0.22](https://huggingface.co/ProprietaryLegal/minimax-m3-legal-reap-0.22) is a text-only prune under review.
-- [MiniMax-M3 0.25](https://huggingface.co/ProprietaryLegal/minimax-m3-legal-reap-0.25) is a text-only prune under review.
+- [MiniMax-M3 0.22](https://huggingface.co/ProprietaryLegal/minimax-m3-legal-reap-0.22) is a text-only prune.
+- [MiniMax-M3 0.25](https://huggingface.co/ProprietaryLegal/minimax-m3-legal-reap-0.25) is a text-only prune.
 
 Neither published M3 checkpoint was repaired by further training. The
 held-out divergence and faithfulness checks were never completed. The BF16

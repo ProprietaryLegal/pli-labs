@@ -1,5 +1,7 @@
 # DeepSeek-V4.1-Flash on 2× DGX Spark — status, full source, and what we learned about measuring (2026-10-27)
 
+> **Retired on November 5, 2026.** For two DGX Sparks use the [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2). This page is kept as a record; its statuses and figures are of October 2026.
+
 PLI Labs serves DeepSeek-V4.1-Flash on two DGX Spark (GB10) nodes with tensor parallelism, and offloads two jobs to an
 x86 host: the DSpark speculative drafter runs on two NVLinked RTX 3090s, and the model's Engram tables are served from x86
 RAM over RDMA. Today we are publishing the full source, plus two focused repositories.

@@ -1,6 +1,9 @@
 # Legal AI Tools
 
-This directory is reserved for public PLI Labs tooling.
+This directory holds the principles for public PLI Labs tooling. The published tools have
+repositories of their own: [PLI Volta Builder](https://github.com/ProprietaryLegal/pli-volta-builder),
+[PLI Custom Quant](https://github.com/ProprietaryLegal/pli-custom-quant) and
+[v100-memory-clock](https://github.com/ProprietaryLegal/v100-memory-clock).
 
 PLI tooling should make legal AI more verifiable, not more mysterious. The
 preferred pattern is a harness: split legal work into narrow steps, preserve

@@ -1,5 +1,7 @@
 # DeepSeek-V4.1-Flash on 2× DGX Spark — republished with tests, build record and a full model card (2026-10-28)
 
+> **Retired on November 5, 2026.** For two DGX Sparks use the [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2). This page is kept as a record; its statuses and figures are of October 2026.
+
 We republished the DSV41 code, refreshed to the evening of 2026-10-27 (the measurement rule's third revision, the
 acceptance split) and with five new branches. New with it:
 

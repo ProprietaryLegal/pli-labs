@@ -1,5 +1,7 @@
 # Long-context serving benchmark with a direct per-step timer, plus RDMA link-interference and failure-drill tools
 
+> **Retired on November 5, 2026.** For two DGX Sparks use the [DGX Megaspeed Honeypot](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2). This page is kept as a record; its statuses and figures are of October 2026.
+
 **Source code.** These are the measurement tools behind every result in PLI Labs' DeepSeek-V4.1-Flash offload work. Overview:
 [DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload](https://huggingface.co/ProprietaryLegal/DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload).
 Methodology: [findings](https://huggingface.co/ProprietaryLegal/dsv41-spark-offload-findings).

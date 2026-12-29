@@ -46,8 +46,8 @@ Blog-ready Markdown posts are stored in:
 
 The published website targets are:
 
-- https://proprietarylegal.com/blog/qwen35-legal-reap-release.html
-- https://proprietarylegal.com/blog/qwen35-legal-reap-research.html
+- https://proprietarylegal.com/research/qwen35-legal-reap-release.html
+- https://proprietarylegal.com/research/qwen35-legal-reap-research.html
 
 ## Privacy Boundary
 

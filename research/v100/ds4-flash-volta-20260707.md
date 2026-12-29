@@ -3,7 +3,9 @@
 Complete public record of PLI Labs' DeepSeek-V4-Flash bring-up on a single
 8× V100-SXM2-32GB node: what worked, what silently corrupted, the controlled
 experiments that pinned it, measured throughput, failed fixes (published as
-negative results), and the downloadable stack. Companion blog post:
+negative results), and the downloadable stack. **Section 9 corrects sections 3 to 6:** the fault was in llama.cpp on every
+backend, not in the V100. The `patches/` and `evidence/` files named below are
+in [deepseek-v4-flash-v100](https://github.com/ProprietaryLegal/deepseek-v4-flash-v100). Companion blog post:
 [`blog/proprietarylegal/v100-minimax-m3-deepseek-v4-flash.md`](../../blog/proprietarylegal/v100-minimax-m3-deepseek-v4-flash.md).
 
 ## 1. Stack and provenance
