@@ -53,7 +53,7 @@ Start here:
 - [Swift 1.5 on 4x V100](https://github.com/ProprietaryLegal/swift-1.5-v100) - 1Cat-vLLM 1.5.1 serving recipe for
   Swift 1.5 (a Qwen3.8-27B fine-tune) on four V100-SXM2-32GB, and a blind A/B against Qwen3.8-27B: same quality on six
   legal-drafting tasks at about half the reasoning ([Hugging Face](https://huggingface.co/ProprietaryLegal/swift-1.5-27b-v100-serving)).
-- [Muse Glimmer Megaspeed Honeypot V-1 to V-8](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-8-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB) - Meta's 30B model on one, two, four or eight V100s of 32 GB: 1CatRT with changes of ours.
+- [Muse Glimmer Megaspeed Honeypot V-1 to V-4](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB) - Meta's 30B model on one, two or four V100s of 32 GB: 1CatRT with changes of ours.
   One script builds and starts it.
 - [Qwen4 Megaspeed Honeypot V-4](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB) - Qwen4-35B-A3B on four V100s of 16 GB, with or without NVLink: 1CatRT with changes of ours
   (measured on 32 GB cards held to 16 GB; a user has run it on four real 16 GB cards). One script builds and starts it.
