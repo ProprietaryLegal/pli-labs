@@ -51,7 +51,7 @@ Start here:
 
 ## Megaspeed Honeypot builds
 
-[Version 3 of the V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine) runs DeepSeek on twelve V100s and Muse on one, two or four. The server runs Rust code on the processor and CUDA kernels on the cards. The number after V is the number of cards.
+[Version 4 of the V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine) runs Muse on one, two or four V100s. DeepSeek accepts text only. We tested it on four, eight and twelve cards. We are still working on the four- and eight-card versions that keep the routed experts in host memory. The server runs Rust code on the processor and CUDA kernels on the cards. The number after V is the number of cards. We measured twelve-card DeepSeek and Muse on December 29, before version 4.
 
 - [V100 Megaspeed Honeypot V-12 · DeepSeek V4.1 Flash 1214](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4). At 128K, one chat reads 15,239 tokens a second and writes 360 on code or 213 on prose. The first token arrived after 8.6 seconds. The [converted weights](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4) go with the 1Cat-vLLM package.
 - [V100 Megaspeed Honeypot V-1 to V-4 · Muse Glimmer 1.5 30B](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it). Four V100s read a 30K prompt at 4,600 tokens a second. One chat writes code at 403 tokens a second after about 1,000 tokens. The [1CatRT package](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB) has its own measurements.
