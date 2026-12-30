@@ -56,7 +56,7 @@ Start here:
 - [Muse Glimmer Megaspeed Honeypot V-1 to V-8](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-8-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB) - Meta's 30B model on one, two, four or eight V100s of 32 GB: 1CatRT with changes of ours.
   One script builds and starts it.
 - [Qwen4 Megaspeed Honeypot V-4](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB) - Qwen4-35B-A3B on four V100s of 16 GB, with or without NVLink: 1CatRT with changes of ours
-  (measured on 32 GB cards held to 16 GB, not run on real 16 GB cards). One script builds and starts it.
+  (measured on 32 GB cards held to 16 GB; a user has run it on four real 16 GB cards). One script builds and starts it.
 - [NemoChonk Megaspeed Honeypot V-4](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4) - NemoChonk-Nano 95B on four V100s in Mistral's own 4-bit weights: 1CatRT with
   18 kernels of ours. One script builds and starts it.
 - [Inkling Megaspeed Honeypot V-12](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4) — a text server for Inkling 2 Small on twelve 32 GB V100s on three NVLink boards. We include the engine, CUDA kernels, converter, test suite and [measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4#measurements). One script builds and starts it. See the [model files](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4) and [the story behind the build](https://proprietarylegal.github.io/volta-v100-research/posts/inkling-2-small.html).
