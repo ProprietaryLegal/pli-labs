@@ -48,6 +48,10 @@ accuracy, refusal behavior or legal reasoning.
 
 ## Release notes
 
+The BF16 weights of both prunes are no longer published. Their Q8_0 files remain:
+[0.35](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf) and
+[0.45](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45-gguf).
+
 - [MiniMax-M2.7 legal REAP 0.35](../reaps/minimax-m2.7-legal-reap-0.35/README.md)
 - [MiniMax-M2.7 legal REAP 0.45](../reaps/minimax-m2.7-legal-reap-0.45/README.md)
 

@@ -14,7 +14,7 @@ tags:
 - mixture-of-experts
 - reap
 - expert-pruning
-base_model: ProprietaryLegal/minimax-m2.7-legal-reap-0.45
+base_model: MiniMaxAI/MiniMax-M2.7
 library_name: llama.cpp
 base_model_relation: quantized
 ---
@@ -40,8 +40,18 @@ check facts and citations. Do not rely on it for unsupervised legal advice.
 
 `minimax-m2.7-legal-reap-0.45.Q8_0.gguf` contains the model, tokenizer and
 chat template. Use a GGUF runtime with `minimax-m2` support, such as llama.cpp.
+The file takes 136 GB (126 GiB) of memory. The history of a chat comes on top.
 
-[Related BF16 checkpoint](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45)
+```bash
+hf download ProprietaryLegal/minimax-m2.7-legal-reap-0.45-gguf minimax-m2.7-legal-reap-0.45.Q8_0.gguf --local-dir .
+llama-server -m minimax-m2.7-legal-reap-0.45.Q8_0.gguf -c 32768 -ngl 99
+```
+
+The [0.35 file](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf) keeps 167 experts per layer and is 24 GB larger.
+Both date from June 2026. The newer [adaptive prune](https://huggingface.co/ProprietaryLegal/MiniMax-2.7-LegalReapV2Adaptive-BASE) of July 2026 has a Q8_0 file of 189 GB.
+We publish no comparison of the three. All our prunes are in [one collection](https://huggingface.co/collections/ProprietaryLegal/legal-reap-prunes-minimax-and-qwen-6adb78fc5dfb6f3e251dccfa).
+
+This file was made from our own 0.45 prune of MiniMax-M2.7, whose unquantized BF16 weights are no longer published.
 
 [Pruning notes on GitHub](https://github.com/ProprietaryLegal/pli-labs/blob/main/reaps/minimax-m2.7-legal-reap-0.45/MODEL_CARD.md)
 

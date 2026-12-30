@@ -33,15 +33,16 @@ The intended benefits are:
 - [Qwen3.5 legal REAP research packet](../research/qwen35-legal-reap/README.md)
   and [campaign narrative](../wiki/qwen35-legal-reap-campaign.md)
 - [MiniMax-M2.7 legal REAP 0.35](minimax-m2.7-legal-reap-0.35/README.md)
-  ([model card](minimax-m2.7-legal-reap-0.35/MODEL_CARD.md),
-  [Hugging Face](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35))
+  ([model card](minimax-m2.7-legal-reap-0.35/MODEL_CARD.md))
 - [MiniMax-M2.7 legal REAP 0.45](minimax-m2.7-legal-reap-0.45/README.md)
-  ([model card](minimax-m2.7-legal-reap-0.45/MODEL_CARD.md),
-  [Hugging Face](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45))
+  ([model card](minimax-m2.7-legal-reap-0.45/MODEL_CARD.md))
 - [MiniMax-M2.7 legal REAP 0.35 GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf)
 - [MiniMax-M2.7 legal REAP 0.45 GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45-gguf)
 - [MiniMax-M2.7 REAP 172B-A10B Q4_K_M GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf)
 - [MiniMax-M2.7 campaign narrative](../wiki/minimax-m2.7-legal-reap-campaign.md)
+
+The BF16 weights of the MiniMax 0.35 and 0.45 prunes are no longer published.
+Their Q8_0 files remain.
 
 No legal benchmark scores are published for the MiniMax 0.35 and 0.45
 checkpoints, their Q8_0 files or the Qwen3.5 checkpoints. These releases

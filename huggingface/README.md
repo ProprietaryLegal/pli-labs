@@ -26,8 +26,6 @@ website links, and repository links. They should not include:
 
 - [Qwen3.5-104b-a10b-LegalReap](https://huggingface.co/ProprietaryLegal/Qwen3.5-104b-a10b-LegalReap)
 - [Qwen3.5-91b-a10b-LegalReap-Layerdrop6](https://huggingface.co/ProprietaryLegal/Qwen3.5-91b-a10b-LegalReap-Layerdrop6)
-- [MiniMax-M2.7 Legal REAP 0.35](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35)
-- [MiniMax-M2.7 Legal REAP 0.45](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45)
 - [MiniMax-M2.7 Legal REAP 0.35 GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf)
 - [MiniMax-M2.7 Legal REAP 0.45 GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45-gguf)
 - [MiniMax-M2.7 REAP 172B-A10B Q4_K_M GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-reap-172b-a10b-q4-k-m-gguf)
@@ -50,7 +48,6 @@ Superseded or merged elsewhere, kept as a record; each page names what to use no
 - [Volta Max uPLIft](https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4)
 - [Volta Full NVFP4](https://huggingface.co/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100)
 - [Volta sPLIt](https://huggingface.co/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-GGUF)
-- [Volta sPLIt HotExperts IQ3_XXS](https://huggingface.co/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-HotExperts-IQ3_XXS) (a reserved name without files)
 - [deepseek-v4.1-flash-sm70](https://huggingface.co/ProprietaryLegal/deepseek-v4.1-flash-sm70)
 - [sm70-fp8-block32-kernels](https://huggingface.co/ProprietaryLegal/sm70-fp8-block32-kernels)
 - [1cat-vllm-sm70-fork](https://huggingface.co/ProprietaryLegal/1cat-vllm-sm70-fork)

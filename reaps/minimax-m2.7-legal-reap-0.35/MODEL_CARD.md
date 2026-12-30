@@ -5,7 +5,9 @@ evaluation of drafting, source review and refusal on incomplete records.
 No legal benchmark scores are published for this checkpoint or its GGUF.
 A lawyer must verify the facts and citations in any draft.
 
-**Built with MiniMax M2.7.** The [MiniMax Non-Commercial License](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35/blob/main/LICENSE)
+The BF16 weights are no longer published. The Q8_0 GGUF remains on Hugging Face.
+
+**Built with MiniMax M2.7.** The [MiniMax Non-Commercial License](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf/blob/main/LICENSE)
 requires prior written permission and attribution for commercial use.
 
 ## Model Details
@@ -22,7 +24,7 @@ requires prior written permission and attribution for commercial use.
 | Prune ratio | 0.35 |
 | Expert cut | 89 experts pruned per prunable layer |
 | Remaining experts | 167 experts per prunable layer |
-| Public weights | Distributed through Hugging Face |
+| Public weights | Q8_0 GGUF on Hugging Face |
 | Public docs | `README.md`, this model card, and the MiniMax-M2.7 campaign narrative |
 | Contact | nick@proprietarylegal.com |
 
@@ -130,7 +132,7 @@ This public card intentionally excludes:
 | Related README | `README.md` |
 | Campaign narrative | `../../wiki/minimax-m2.7-legal-reap-campaign.md` |
 | Release principles | `../../wiki/release-principles.md` |
-| Hugging Face checkpoint | `https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35` |
+| BF16 checkpoint | No longer published |
 | Hugging Face GGUF | `https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf` |
 
 ## Citation
@@ -145,5 +147,4 @@ If discussing this candidate, cite it as:
 - https://proprietarylegal.com
 - https://proprietarylegal.ai
 - https://github.com/ProprietaryLegal/pli-labs
-- https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35
 - https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf

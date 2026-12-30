@@ -5,7 +5,9 @@ review and abstention. No legal benchmark scores are published for the BF16
 checkpoint or its Q8_0 release. Evaluate each file on the work you intend
 to do under a lawyer’s supervision.
 
-[Model card](MODEL_CARD.md) · [BF16 checkpoint](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45) · [Q8_0 GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45-gguf)
+[Model card](MODEL_CARD.md) · [Q8_0 GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.45-gguf)
+
+The BF16 weights are no longer published. The Q8_0 file remains.
 
 ## How The 0.45 Run Was Created
 
