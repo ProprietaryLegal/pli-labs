@@ -49,7 +49,7 @@ Work in progress: KV page packing validated on GB10 at 327,680 (production promo
 
 Upstream forks: [Spark image and offload code](https://github.com/ProprietaryLegal/deepseek-v41-1017-dgx-spark) · [two-node launcher](https://github.com/ProprietaryLegal/dgx-spark-deepseek-v41).
 
-[Hugging Face collection](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-two-dgx-sparks-6adab604a517b426ded3916e) · [PLI Labs research](https://proprietarylegal.ai/research/index.html).
+[Hugging Face collection](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-two-dgx-sparks) · [PLI Labs research](https://proprietarylegal.ai/research/index.html).
 
 <!-- pli:footer:start -->
 

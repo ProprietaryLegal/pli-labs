@@ -337,7 +337,7 @@ removes the hidden 2x mixed-KV prefill cliff (79.4 → 161.3 t/s).
 The vLLM numbers above run on our rebuild of the community 1CatAI V100 vLLM
 fork (v1.2.1 class). The as-shipped build was **unable to serve any model** —
 three independent defects, all diagnosed with reproducible evidence and fixed
-(upstreamed as [1CatAI/1Cat-vLLM PR #96](https://github.com/1CatAI/1Cat-vLLM/pull/96)):
+(upstreamed as [1CatAI/1Cat-vLLM PR #96](https://github.com/1CatAI/1CatRT/pull/96)):
 
 1. **A torch-version gate silently skips the entire generic op library.**
    The build gates the `_C_stable_libtorch` extension on torch ≥ 2.10; built

@@ -49,7 +49,7 @@ llama-server -m minimax-m2.7-legal-reap-0.45.Q8_0.gguf -c 32768 -ngl 99
 
 The [0.35 file](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf) keeps 167 experts per layer and is 24 GB larger.
 Both date from June 2026. The newer [adaptive prune](https://huggingface.co/ProprietaryLegal/MiniMax-2.7-LegalReapV2Adaptive-BASE) of July 2026 has a Q8_0 file of 189 GB.
-We publish no comparison of the three. All our prunes are in [one collection](https://huggingface.co/collections/ProprietaryLegal/legal-reap-prunes-minimax-and-qwen-6adb78fc5dfb6f3e251dccfa).
+We publish no comparison of the three. All our prunes are in [one collection](https://huggingface.co/collections/ProprietaryLegal/legal-reap-prunes-minimax-and-qwen).
 
 This file was made from our own 0.45 prune of MiniMax-M2.7, whose unquantized BF16 weights are no longer published.
 

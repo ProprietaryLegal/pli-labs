@@ -6,7 +6,7 @@
 > coherent greedy output and sane logprobs — see §7 for the full matrix and the two scope
 > corrections (act-order and bias are rejected by the sm_70 host dispatch).
 
-[1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) is the vLLM fork that keeps modern
+[1Cat-vLLM](https://github.com/1CatAI/1CatRT) is the vLLM fork that keeps modern
 serving alive on Volta (sm_70): TurboMind-derived W4A16 kernels, a flash-attention-v100
 port, and a Marlin port credited as marlin_v100. AWQ works out of the box. GPTQ does not:
 issue #87 reports `CUDA error: no kernel image is available` inside `gptq_marlin_repack`
@@ -104,7 +104,7 @@ On a dedicated sm_70 wheel built from current main (CUDA 12.6, torch 2.10.0+cu12
   official wheel serves Volta and Turing+ together. Proposed to the maintainer; mechanical
   but needs dual-arch runtime testing.
 
-## 7. Runtime verification results (2026-07-10, Tesla V100-SXM2-32GB, GPU 0)
+## 7. Runtime verification results (2026-07-10, Tesla V100-SXM2-32GB)
 
 Fresh py3.12 venv, `torch==2.10.0+cu128`, wheel built from `fix/gptq-sm70` (`054e2fd2`)
 with `TORCH_CUDA_ARCH_LIST=7.0`; all runs TP1, `dtype=float16`, greedy, `logprobs=3`,
@@ -141,4 +141,4 @@ ImportError. Check `find build -name "*.o" -size 0` after any interrupted vLLM b
 - vLLM project for the Marlin kernel family.
 - PLI Labs V100 serving research (proprietarylegal.ai).
 
-**Upstream PR:** https://github.com/1CatAI/1Cat-vLLM/pull/100 (opened 2026-07-10; comments with validation evidence on issues #87 and #94).
+**Upstream PR:** https://github.com/1CatAI/1CatRT/pull/100 (opened 2026-07-10; comments with validation evidence on issues #87 and #94).

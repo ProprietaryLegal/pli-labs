@@ -24,6 +24,16 @@ website links, and repository links. They should not include:
 
 ## Published Repositories
 
+### Megaspeed Honeypot builds
+
+- [V100 Megaspeed Honeypot V-12 · DeepSeek V4.1 Flash 1214, converted weights for the 1Cat-vLLM package](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
+- [V100 Megaspeed Honeypot V-8 · DeepSeek V4.1 Flash 1214, EXL3](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)
+- [V100 Megaspeed Honeypot V-4 · DeepSeek V4.1 Flash 1214, NVFP4 with host memory](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4)
+- [DGX Megaspeed Honeypot · DeepSeek V4.1 Flash 1214 on two Sparks](https://huggingface.co/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
+- [V100 Megaspeed Honeypot V-12 · Inkling 2 Small](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4)
+
+### Model pruning and tokenizer work
+
 - [Qwen3.5-104b-a10b-LegalReap](https://huggingface.co/ProprietaryLegal/Qwen3.5-104b-a10b-LegalReap)
 - [Qwen3.5-91b-a10b-LegalReap-Layerdrop6](https://huggingface.co/ProprietaryLegal/Qwen3.5-91b-a10b-LegalReap-Layerdrop6)
 - [MiniMax-M2.7 Legal REAP 0.35 GGUF](https://huggingface.co/ProprietaryLegal/minimax-m2.7-legal-reap-0.35-gguf)
@@ -35,13 +45,7 @@ website links, and repository links. They should not include:
 - [MiniMax-M3 Legal REAP 0.25](https://huggingface.co/ProprietaryLegal/minimax-m3-legal-reap-0.25)
 - [Qwen3.8-27B-CJK-Trim](https://huggingface.co/ProprietaryLegal/Qwen3.8-27B-CJK-Trim)
 
-Models for the Megaspeed Honeypot builds:
-
-- [DeepSeek V-12, twelve V100s](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
-- [DeepSeek V-8, eight V100s](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)
-- [DeepSeek V-4, four V100s](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4)
-- [Inkling V-12, twelve V100s](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4)
-- [DeepSeek on two DGX Sparks](https://huggingface.co/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
+### Earlier packages and research
 
 Superseded or merged elsewhere, kept as a record; each page names what to use now:
 
@@ -55,7 +59,7 @@ Superseded or merged elsewhere, kept as a record; each page names what to use no
 
 DGX sPLIce, the build for two DGX Sparks retired on November 5, 2026, and its parts:
 
-- [DeepSeek-V4.1-Flash on two DGX Sparks (collection)](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-two-dgx-sparks-6adab604a517b426ded3916e)
+- [DeepSeek-V4.1-Flash on two DGX Sparks (collection)](https://huggingface.co/collections/ProprietaryLegal/deepseek-v41-flash-on-two-dgx-sparks)
 - [DeepSeek-V4.1-Flash-1017-EXL3-2.75bpw-LegalWeighted-DGX-Spark](https://huggingface.co/ProprietaryLegal/DeepSeek-V4.1-Flash-1017-EXL3-2.75bpw-LegalWeighted-DGX-Spark)
 - [DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload](https://huggingface.co/ProprietaryLegal/DeepSeek-V4.1-Flash-2xDGX-Spark-x86-offload)
 - [dsv41-spark-offload-findings](https://huggingface.co/ProprietaryLegal/dsv41-spark-offload-findings)
@@ -74,7 +78,7 @@ DGX sPLIce, the build for two DGX Sparks retired on November 5, 2026, and its pa
 
 Recipes and data:
 
-- [swift-1.5-27b-v100-serving](https://huggingface.co/ProprietaryLegal/swift-1.5-27b-v100-serving) (Swift 1.5 / Qwen3.8-27B on 4x V100: serving recipe and A/B)
+- [swift-1.5-27b-v100-serving](https://huggingface.co/ProprietaryLegal/swift-1.5-27b-v100-serving) (Swift 1.5 on four V100s with 1Cat-vLLM 1.5.1)
 - [pli-local-llm-serving-results](https://huggingface.co/datasets/ProprietaryLegal/pli-local-llm-serving-results) (dataset: speeds on four RTX 3090s; [recipes and patches](https://github.com/Mermiges/pli-local-llm-serving))
 
 ## Model Card Sources
