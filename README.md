@@ -58,7 +58,7 @@ Start here:
 
 ### Other builds
 
-- [V100 Megaspeed Honeypot V-4 · Qwen4-35B-A3B](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB) runs on four 16 GB V100s with or without NVLink. We measured it on 32 GB cards held to 16 GB. A user has run it on four 16 GB cards.
+- [V100 Megaspeed Honeypot V-4 · Qwen4-35B-A3B](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB) runs on four V100s with 16 GB used of each: on our own engine with NVLink, and as a package on 1CatRT with or without it. We measured on 32 GB cards held to 16 GB. A user has run the package on four 16 GB cards.
 - [V100 Megaspeed Honeypot V-8 · DeepSeek V4.1 Flash 1214](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4) keeps all 15,360 experts on eight cards. We kept 7,449 in DeepSeek’s 4-bit form and used EXL3 for the rest. [Model files](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)
 - [V100 Megaspeed Honeypot V-4 · DeepSeek V4.1 Flash 1214](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4) keeps every routed expert in the computer’s memory in DeepSeek’s 4-bit form and two fifths on the cards as well. [Model files](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4)
 - [V100 Megaspeed Honeypot V-4 · Mistral 5 Nano](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4) runs NemoChonk-Nano 95B on four 32 GB V100s with 1CatRT and 18 kernels of ours.
