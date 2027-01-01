@@ -51,11 +51,11 @@ Start here:
 
 ## Megaspeed Honeypot builds
 
-The number after V is the number of cards. The first four run on [our own engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine), version 5.1, in Rust on the processor and CUDA on the cards. DeepSeek runs on it on four cards too; we are still making that faster.
+The number after V is the number of cards. The first four run on [our own engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine), version 5.2, in Rust on the processor and CUDA on the cards. DeepSeek runs on it on four cards too; we are still making that faster.
 
 - [V100 Megaspeed Honeypot V-12 · DeepSeek V4.1 Flash 1214](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4). At 128K, one chat reads 16,474 tokens a second and writes 373 on code or 222 on prose. The first token arrives after 8.0 seconds. Measured January 1, 2027. The [converted weights](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4) go with the package of December 28, 2026, from before our engine.
 - [V100 Megaspeed Honeypot V-8 FP · DeepSeek V4.1 Flash 1214](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-FP-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-8x32GB-PP2xTP4), with every expert in full in the computer's memory. One chat reads 8,854 tokens a second at 128K and writes 360 on code after 8K. Measured January 1, 2027.
-- [V100 Megaspeed Honeypot V-4 · Qwen4-35B-A3B](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB), with 16 GB used of each card. One chat reads 19,389 tokens a second at 120K and writes 663 on code. Measured December 31, 2026 on 32 GB cards held to 16 GB.
+- [V100 Megaspeed Honeypot V-4 · Qwen4-35B-A3B](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB), with 16 GB used of each card. One chat reads 19,389 tokens a second at 120K and writes 663 on code. Measured December 31, 2026 on 32 GB cards held to 16 GB. One V100 with 32 GB is enough too: it reads 6,536 tokens a second and writes 288 on code, measured January 1, 2027.
 - [V100 Megaspeed Honeypot V-1 to V-4 · Muse Glimmer 1.5 30B](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB). Four V100s read a 30K prompt at 4,612 tokens a second. One chat writes code at 399 tokens a second after about 1,000 tokens. Measured December 30, 2026.
 
 ### More Megaspeed Honeypots
