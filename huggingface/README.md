@@ -26,7 +26,7 @@ website links, and repository links. They should not include:
 
 ### Megaspeed Honeypot builds
 
-For DeepSeek V-12, version 4 of the [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) accepts text only. `scripts/deepseek.sh` builds the twelve-card pack from DeepSeek’s own checkpoint. The converted files below are for 1Cat-vLLM.
+For DeepSeek V-12, the [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) makes its pack from DeepSeek’s own checkpoint (`scripts/deepseek.sh`) and, with `PICTURES=1`, reads pictures too. The converted files below are for 1Cat-vLLM.
 
 - [V100 Megaspeed Honeypot V-12 · DeepSeek V4.1 Flash 1214, converted weights for the 1Cat-vLLM package](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
 - [V100 Megaspeed Honeypot V-8 · DeepSeek V4.1 Flash 1214, EXL3](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)
